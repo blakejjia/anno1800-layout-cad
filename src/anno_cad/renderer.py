@@ -1,4 +1,4 @@
-"""High-resolution 2D CAD Blueprint PNG renderer for Anno 1800 layouts."""
+"""Anno Designer / Wiki City Layouts style HD 2D CAD Blueprint PNG renderer."""
 
 from __future__ import annotations
 
@@ -8,27 +8,58 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.offsetbox import AnnotationBbox, OffsetImage
+from PIL import Image
 
 from .models import Layout, ValidationReport
 
+DEFAULT_ICONS_DIR = Path(__file__).resolve().parents[2] / "data" / "icons"
+
+# Classic Anno Designer flat palette (fill, border)
 KIND_COLORS: dict[str, tuple[str, str]] = {
-    "residence": ("#4A90D9", "#1E4B7A"),
-    "town_hall": ("#F5A623", "#8B5700"),
-    "post_office": ("#2ECC71", "#146B3A"),
-    "post_box": ("#27AE60", "#145A32"),
-    "trade_union": ("#9B59B6", "#4A235A"),
-    "power_plant": ("#E74C3C", "#78281F"),
-    "factory": ("#E67E22", "#7E3E0B"),
-    "warehouse": ("#1ABC9C", "#0E6251"),
-    "public": ("#F1C40F", "#7D6608"),
+    "residence": ("#5B7FA6", "#1A1A1A"),
+    "town_hall": ("#FF5C93", "#1A1A1A"),
+    "post_office": ("#7ED38E", "#1A1A1A"),
+    "post_box": ("#52BE80", "#1A1A1A"),
+    "trade_union": ("#B57EDC", "#1A1A1A"),
+    "power_plant": ("#FFF200", "#1A1A1A"),
+    "factory": ("#F5B041", "#1A1A1A"),
+    "warehouse": ("#FFDAB9", "#1A1A1A"),
+    "public": ("#FFD8B1", "#1A1A1A"),
+}
+
+KIND_DEFAULT_ICONS: dict[str, str] = {
+    "residence": "A7_resident.png",
+    "town_hall": "A7_townhall.png",
+    "post_office": "A7_post_office_dlc11.png",
+    "post_box": "A7_postbox_b.png",
+    "trade_union": "A7_guildhouse.png",
+    "power_plant": "A7_electric_works_oil.png",
 }
 
 RADIUS_COLORS: dict[str, str] = {
-    "town_hall": "#F39C12",
-    "post_office": "#27AE60",
-    "post_box": "#2ECC71",
-    "trade_union": "#8E44AD",
+    "town_hall": "#D81B60",
+    "post_office": "#1E8449",
+    "post_box": "#1E8449",
+    "trade_union": "#7D3C98",
 }
+
+# Smooth electric yellow -> amber -> orange-red power gradient
+POWER_CMAP = LinearSegmentedColormap.from_list(
+    "anno_power",
+    ["#FFF176", "#FFD54F", "#FFB300", "#FB8C00", "#E53935"],
+)
+
+
+def _load_icon(kind: str, icons_dir: Path) -> Image.Image | None:
+    fname = KIND_DEFAULT_ICONS.get(kind)
+    if not fname:
+        return None
+    p = icons_dir / fname
+    if not p.exists():
+        return None
+    return Image.open(p).convert("RGBA")
 
 
 def render_layout_png(
@@ -36,220 +67,255 @@ def render_layout_png(
     report: ValidationReport,
     out_path: Path | str,
     title: str | None = None,
+    icons_dir: Path | str = DEFAULT_ICONS_DIR,
 ) -> Path:
-    """Render a crisp 2D CAD blueprint with grid, buildings, roads, radii, and telemetry."""
+    """Render a clean, light-mode Anno Designer style 2D CAD blueprint with power gradient."""
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    icons_path = Path(icons_dir)
 
     min_x, min_y, max_x, max_y = layout.bounding_box()
     pad = 2
     x0, x1 = min_x - pad, max_x + 1 + pad
     y0, y1 = min_y - pad, max_y + 1 + pad
+    grid_w = x1 - x0
+    grid_h = y1 - y0
 
-    fig = plt.figure(figsize=(15, 11), dpi=160, facecolor="#141820")
-    gs = fig.add_gridspec(1, 2, width_ratios=[3.2, 1.15], wspace=0.06)
+    # Size figure proportionally to grid so tiles are always square and crisp
+    fig_h = 10.5
+    grid_fig_w = fig_h * (grid_w / max(grid_h, 1))
+    panel_w = 2.6
+    fig_w = grid_fig_w + panel_w
+
+    fig = plt.figure(figsize=(fig_w, fig_h), dpi=180, facecolor="#FFFFFF")
+    gs = fig.add_gridspec(1, 2, width_ratios=[grid_fig_w, panel_w], wspace=0.03)
     ax = fig.add_subplot(gs[0])
     ax_info = fig.add_subplot(gs[1])
 
-    ax.set_facecolor("#1B212C")
+    ax.set_facecolor("#FFFFFF")
     ax.set_aspect("equal")
     ax.set_xlim(x0, x1)
-    ax.set_ylim(y1, y0)  # Top-down grid coordinates
+    ax.set_ylim(y1, y0)
+    ax.set_xticks([])
+    ax.set_yticks([])
+    for spine in ax.spines.values():
+        spine.set_edgecolor("#222222")
+        spine.set_linewidth(0.8)
 
-    # Draw subtle 1x1 grid
+    # 1. Clean Anno Designer 1x1 gridlines on white background
     for gx in range(x0, x1 + 1):
-        lw = 0.6 if gx % 5 == 0 else 0.25
-        alpha = 0.28 if gx % 5 == 0 else 0.12
-        ax.axvline(gx, color="#95A5A6", linewidth=lw, alpha=alpha, zorder=1)
+        ax.axvline(gx, color="#000000", linewidth=0.35, alpha=0.35, zorder=1)
     for gy in range(y0, y1 + 1):
-        lw = 0.6 if gy % 5 == 0 else 0.25
-        alpha = 0.28 if gy % 5 == 0 else 0.12
-        ax.axhline(gy, color="#95A5A6", linewidth=lw, alpha=alpha, zorder=1)
+        ax.axhline(gy, color="#000000", linewidth=0.35, alpha=0.35, zorder=1)
 
-    # Draw roads (colored by power distance if available)
-    max_pdist = max(report.road_power_distances.values(), default=1) or 1
-    cmap = plt.get_cmap("YlOrRd")
+    # 2. Seamless borderless roads colored by smooth power-distance gradient
     for rx, ry in layout.roads:
         d = report.road_power_distances.get((rx, ry))
         if d is not None:
-            # Map 0..71 to warm yellow->orange->red
-            norm = min(1.0, d / 71.0)
-            rcolor = cmap(0.15 + 0.7 * norm)
+            norm = min(1.0, max(0.0, d / 71.0))
+            rcolor = POWER_CMAP(norm)
         else:
-            rcolor = "#7F8C8D"
+            rcolor = "#A6A6A6"
+        # Slight overlap (+0.02) removes hairline seams between adjacent road tiles
         rect = patches.Rectangle(
-            (rx, ry),
-            1,
-            1,
+            (rx - 0.01, ry - 0.01),
+            1.02,
+            1.02,
             facecolor=rcolor,
-            edgecolor="#2C3E50",
-            linewidth=0.35,
-            alpha=0.88,
+            edgecolor="none",
             zorder=2,
         )
         ax.add_patch(rect)
 
-    # Draw power entry markers
-    for pe in layout.power_entries:
-        ax.plot(
-            pe.x + 0.5,
-            pe.y + 0.5,
-            marker="P",
-            markersize=12,
-            color="#FFFF00",
-            markeredgecolor="#000000",
-            markeredgewidth=1.2,
-            zorder=8,
-        )
-        ax.text(
-            pe.x + 0.5,
-            pe.y - 0.5,
-            "POWER IN",
-            color="#FFEE58",
-            fontsize=8,
-            fontweight="bold",
-            ha="center",
-            va="bottom",
-            zorder=9,
-        )
+    # 3. Buildings with classic Anno Designer flat colors, crisp borders & official game icons
+    icon_cache: dict[str, Image.Image | None] = {}
+    # Estimate pixels per tile to scale icons cleanly inside each building
+    px_per_tile = (fig_h * 72.0) / max(grid_h, 1)  # points per tile
 
-    # Draw buildings
     for b in layout.buildings:
-        fc, ec = KIND_COLORS.get(b.kind, ("#BDC3C7", "#2C3E50"))
+        fc, ec = KIND_COLORS.get(b.kind, ("#D5D8DC", "#1A1A1A"))
         rect = patches.Rectangle(
             (b.x, b.y),
             b.width,
             b.height,
             facecolor=fc,
             edgecolor=ec,
-            linewidth=1.3 if b.kind != "residence" else 0.9,
-            alpha=0.92,
+            linewidth=0.9 if b.kind == "residence" else 1.3,
             zorder=4,
         )
         ax.add_patch(rect)
+
+        if b.kind not in icon_cache:
+            icon_cache[b.kind] = _load_icon(b.kind, icons_path)
+        img = icon_cache[b.kind]
         cx, cy = b.center
-        if b.kind == "residence":
-            pdist = report.building_power_distances.get(b.id)
-            lbl = f"{pdist}" if pdist is not None else "H"
+        if img is not None:
+            min_dim = min(b.width, b.height)
+            target_pt = min_dim * px_per_tile * (0.76 if b.kind == "residence" else 0.72)
+            zoom = target_pt / max(img.size)
+            ab = AnnotationBbox(
+                OffsetImage(img, zoom=zoom),
+                (cx, cy),
+                frameon=False,
+                zorder=5,
+            )
+            ax.add_artist(ab)
+        elif b.kind != "residence":
             ax.text(
                 cx,
                 cy,
-                lbl,
-                color="#FFFFFF",
-                fontsize=6.2,
+                b.label or b.kind,
+                color="#111111",
+                fontsize=7.5,
                 fontweight="bold",
                 ha="center",
                 va="center",
                 zorder=5,
             )
-        else:
-            short = b.label or b.kind.upper()
-            ax.text(
-                cx,
-                cy,
-                short,
-                color="#FFFFFF",
-                fontsize=7.5,
-                fontweight="bold",
-                ha="center",
-                va="center",
-                zorder=6,
-            )
 
-    # Draw circular influence radii
+    # 4. Single-side power entry marker (electric icon)
+    elec_img = _load_icon("power_plant", icons_path)
+    for pe in layout.power_entries:
+        if elec_img is not None:
+            zoom = (1.55 * px_per_tile) / max(elec_img.size)
+            ab = AnnotationBbox(
+                OffsetImage(elec_img, zoom=zoom),
+                (pe.x + 0.5, pe.y + 0.5),
+                frameon=True,
+                bboxprops=dict(boxstyle="round,pad=0.12", facecolor="#FFF200", edgecolor="#1A1A1A", lw=1.0),
+                zorder=8,
+            )
+            ax.add_artist(ab)
+        else:
+            ax.plot(pe.x + 0.5, pe.y + 0.5, marker="P", markersize=11, color="#FFF200", markeredgecolor="#1A1A1A", zorder=8)
+
+    # 5. Subtle dashed circular influence radii
     for b in layout.buildings:
         if b.influence_radius > 0:
             cx, cy = b.center
-            rc = RADIUS_COLORS.get(b.kind, "#FFFFFF")
+            rc = RADIUS_COLORS.get(b.kind, "#333333")
             circ = patches.Circle(
                 (cx, cy),
                 b.influence_radius,
                 fill=False,
                 edgecolor=rc,
-                linewidth=2.0,
+                linewidth=1.5,
                 linestyle="--",
-                alpha=0.9,
+                alpha=0.8,
                 zorder=7,
             )
             ax.add_patch(circ)
 
-    ax.set_title(
-        title or layout.name,
-        color="#ECF0F1",
-        fontsize=13,
-        fontweight="bold",
-        pad=10,
-    )
-    ax.tick_params(colors="#95A5A6", labelsize=8)
-
-    # Right telemetry panel
-    ax_info.set_facecolor("#1B212C")
+    # 6. Minimal Anno Designer style right-hand summary cards
+    ax_info.set_facecolor("#FFFFFF")
     ax_info.axis("off")
 
     m = report.metrics
     counts = m.get("counts_by_kind", {})
     bbox = m.get("bounding_box", {})
-    status_str = "PASS (ALL HARD RULES OK)" if report.valid else f"FAIL ({len(report.issues)} issues)"
-    status_color = "#2ECC71" if report.valid else "#E74C3C"
+    max_pd = m.get("max_building_power_road_distance") or 0
 
-    lines = [
-        ("CAD DESIGN CHECK", "#ECF0F1", 12, "bold"),
-        (status_str, status_color, 10, "bold"),
-        ("", "#FFFFFF", 6, "normal"),
-        ("BUILDING COUNTS", "#F39C12", 10, "bold"),
-    ]
-    for k, v in counts.items():
-        lines.append((f"  {k}: {v}", "#DCE4EC", 9.5, "normal"))
-
-    lines.extend([
-        ("", "#FFFFFF", 6, "normal"),
-        ("SPACE & ROAD METRICS", "#F39C12", 10, "bold"),
-        (f"  Bounding Box: {bbox.get('width',0)} x {bbox.get('height',0)} ({bbox.get('area',0)} tiles)", "#DCE4EC", 9, "normal"),
-        (f"  Road Tiles: {m.get('road_tiles', 0)}", "#DCE4EC", 9, "normal"),
-        (f"  Building Tiles: {m.get('building_tiles', 0)}", "#DCE4EC", 9, "normal"),
-        (f"  Residence / Used: {m.get('residence_tile_ratio_over_used', 0)*100:.1f}%", "#DCE4EC", 9, "normal"),
-        (f"  Used / BBox: {m.get('space_efficiency_used_over_bbox', 0)*100:.1f}%", "#DCE4EC", 9, "normal"),
-        ("", "#FFFFFF", 6, "normal"),
-        ("POWER & COVERAGE", "#F39C12", 10, "bold"),
-        (f"  Max House Power Dist: {m.get('max_building_power_road_distance')} / 71", "#DCE4EC", 9, "normal"),
-        (f"  Remaining Lead-in Budget: {71 - (m.get('max_building_power_road_distance') or 0)} tiles", "#2ECC71", 9, "bold"),
-    ])
-
-    for rk, cov in m.get("coverage", {}).items():
-        lines.append(
-            (
-                f"  {rk}: {cov['covered']}/{cov['total']} (max r={cov['max_center_distance']})",
-                "#DCE4EC",
-                9,
-                "normal",
-            )
+    def draw_card(y_top: float, height: float, heading: str, body_lines: list[tuple[str, str, str]]) -> float:
+        card = patches.FancyBboxPatch(
+            (0.03, y_top - height),
+            0.94,
+            height,
+            boxstyle="round,pad=0.012,rounding_size=0.015",
+            facecolor="#FAFAFA",
+            edgecolor="#D5D8DC",
+            linewidth=0.9,
+            transform=ax_info.transAxes,
         )
-
-    lines.extend([
-        ("", "#FFFFFF", 6, "normal"),
-        ("LEGEND", "#F39C12", 10, "bold"),
-        ("  Blue 3x3 = Residence (number = power dist)", "#4A90D9", 8.5, "normal"),
-        ("  Orange 4x4 = Town Hall (R=20)", "#F5A623", 8.5, "normal"),
-        ("  Green 6x4 = Post Office (R=24)", "#2ECC71", 8.5, "normal"),
-        ("  Yellow-Red 1x1 = Paved Road (Power Dist)", "#F1C40F", 8.5, "normal"),
-        ("  Yellow '+' = Single-Side Power Entry", "#FFEE58", 8.5, "normal"),
-    ])
-
-    y_pos = 0.97
-    for text, color, fs, weight in lines:
+        ax_info.add_patch(card)
         ax_info.text(
-            0.05,
-            y_pos,
-            text,
-            color=color,
-            fontsize=fs,
-            fontweight=weight,
+            0.07,
+            y_top - 0.015,
+            heading,
+            color="#566573",
+            fontsize=8.5,
+            fontweight="bold",
             va="top",
             ha="left",
             transform=ax_info.transAxes,
         )
-        y_pos -= 0.036 if text else 0.018
+        yy = y_top - 0.045
+        for txt, col, wt in body_lines:
+            ax_info.text(
+                0.07,
+                yy,
+                txt,
+                color=col,
+                fontsize=9.0,
+                fontweight=wt,
+                va="top",
+                ha="left",
+                transform=ax_info.transAxes,
+            )
+            yy -= 0.028
+        return y_top - height - 0.02
 
-    plt.savefig(out_path, dpi=160, bbox_inches="tight", facecolor=fig.get_facecolor())
+    y = 0.99
+    status_txt = "PASS" if report.valid else f"FAIL ({len(report.issues)})"
+    status_col = "#1E8449" if report.valid else "#C0392B"
+    y = draw_card(
+        y,
+        0.08,
+        "CAD Check",
+        [(status_txt, status_col, "bold")],
+    )
+
+    y = draw_card(
+        y,
+        0.105,
+        "Bounding Box",
+        [
+            (f"{bbox.get('width', 0)} x {bbox.get('height', 0)}  ({bbox.get('area', 0)} tiles)", "#1C2833", "bold"),
+            (f"Efficiency: {m.get('space_efficiency_used_over_bbox', 0)*100:.0f}%", "#566573", "normal"),
+        ],
+    )
+
+    label_map = {
+        "residence": "Residence",
+        "town_hall": "Town Hall (R=20)",
+        "post_office": "Post Office (R=24)",
+        "post_box": "Post Box (R=12)",
+        "trade_union": "Trade Union (R=15)",
+        "power_plant": "Power Plant",
+    }
+    b_lines = [
+        (f"{v} x {label_map.get(k, k)}", "#1C2833", "bold" if k == "residence" else "normal")
+        for k, v in counts.items()
+    ]
+    b_lines.append((f"{m.get('road_tiles', 0)} x Paved Road", "#566573", "normal"))
+    y = draw_card(y, 0.055 + 0.028 * len(b_lines), "Buildings", b_lines)
+
+    # Power card with compact gradient bar
+    power_card_h = 0.145
+    y_next = draw_card(
+        y,
+        power_card_h,
+        "Power Grid (<= 71)",
+        [
+            (f"Max Reach: {max_pd} / 71", "#1C2833", "bold"),
+            (f"Margin: +{71 - max_pd} tiles", "#1E8449", "bold"),
+        ],
+    )
+    # Draw smooth mini colorbar inside the Power card
+    bar_x0, bar_w, bar_y, bar_h = 0.08, 0.84, y - power_card_h + 0.025, 0.018
+    n_steps = 40
+    for i in range(n_steps):
+        seg = patches.Rectangle(
+            (bar_x0 + bar_w * i / n_steps, bar_y),
+            bar_w / n_steps + 0.002,
+            bar_h,
+            facecolor=POWER_CMAP(i / (n_steps - 1)),
+            edgecolor="none",
+            transform=ax_info.transAxes,
+        )
+        ax_info.add_patch(seg)
+    ax_info.text(bar_x0, bar_y - 0.005, "0", color="#566573", fontsize=7.5, va="top", ha="left", transform=ax_info.transAxes)
+    ax_info.text(bar_x0 + bar_w, bar_y - 0.005, "71", color="#566573", fontsize=7.5, va="top", ha="right", transform=ax_info.transAxes)
+
+    plt.savefig(out_path, dpi=180, bbox_inches="tight", facecolor="#FFFFFF")
     plt.close(fig)
     return out_path

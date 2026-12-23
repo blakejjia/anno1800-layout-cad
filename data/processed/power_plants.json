@@ -1,0 +1,124 @@
+[
+  {
+    "guid": 114751,
+    "name": "Heater",
+    "name_en": "Heater",
+    "name_zh": "暖炉",
+    "region_guid": 160001,
+    "width": 3,
+    "height": 4,
+    "tpmin": 2,
+    "inputs": [
+      {
+        "Amount": 1,
+        "Product": 1010226,
+        "StorageAmount": 20
+      }
+    ],
+    "maintenances": [
+      {
+        "Amount": 50,
+        "Product": 1010017
+      }
+    ],
+    "verified_road_range": null
+  },
+  {
+    "guid": 117547,
+    "name": "Gas-Fired Power Plant",
+    "name_en": "Gas-Fired Power Plant",
+    "name_zh": "燃气发电厂",
+    "region_guid": 5000000,
+    "width": 5,
+    "height": 6,
+    "tpmin": 1.3333333333333335,
+    "inputs": [
+      {
+        "Amount": 1,
+        "Product": 112706,
+        "StorageAmount": 10
+      }
+    ],
+    "maintenances": [
+      {
+        "Amount": 1200,
+        "InactiveAmount": 600,
+        "Product": 1010017
+      },
+      {
+        "Amount": 250,
+        "Product": 1010117,
+        "ShutdownThreshold": 0.5
+      }
+    ],
+    "verified_road_range": {
+      "dirt_road_range": 57,
+      "paved_road_range": 85,
+      "notes": "Gas-Fired Power Plant"
+    }
+  },
+  {
+    "guid": 100780,
+    "name": "Oil Power Plant",
+    "name_en": "Oil Power Plant",
+    "name_zh": "燃油发电厂",
+    "region_guid": 5000000,
+    "width": 5,
+    "height": 5,
+    "tpmin": 12,
+    "inputs": [
+      {
+        "Amount": 1,
+        "Product": 1010566,
+        "StorageAmount": 100
+      }
+    ],
+    "maintenances": [
+      {
+        "Amount": 400,
+        "InactiveAmount": 200,
+        "Product": 1010017
+      },
+      {
+        "Amount": 150,
+        "Product": 1010117,
+        "ShutdownThreshold": 0.5
+      }
+    ],
+    "verified_road_range": {
+      "dirt_road_range": 48,
+      "paved_road_range": 71,
+      "notes": "Oil Power Plant"
+    }
+  },
+  {
+    "guid": 5164,
+    "name": "Power Station",
+    "name_en": "Power Station",
+    "name_zh": "发电厂",
+    "region_guid": 5000001,
+    "width": null,
+    "height": null,
+    "tpmin": 12,
+    "inputs": [
+      {
+        "Amount": 1,
+        "Product": 1010566,
+        "StorageAmount": 100
+      }
+    ],
+    "maintenances": [
+      {
+        "Amount": 400,
+        "InactiveAmount": 200,
+        "Product": 1010017
+      },
+      {
+        "Amount": 150,
+        "Product": 1010367,
+        "ShutdownThreshold": 0.5
+      }
+    ],
+    "verified_road_range": null
+  }
+]

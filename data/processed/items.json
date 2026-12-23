@@ -1,0 +1,3542 @@
+[
+  {
+    "guid": 190619,
+    "name": "Veteran Whaler",
+    "name_en": "Veteran Whaler",
+    "name_zh": "资深捕鲸者",
+    "factories": [
+      1010278,
+      101262,
+      118729,
+      7919
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010234
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190620,
+    "name": "Daring Scuba Diver",
+    "name_en": "Daring Scuba Diver",
+    "name_zh": "大胆水肺潜水员",
+    "factories": [
+      1010339
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 120042
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190621,
+    "name": "Mother of Pearls",
+    "name_en": "Mother of Pearls",
+    "name_zh": "珍珠之母",
+    "factories": [
+      1010278,
+      101262,
+      118729,
+      7919,
+      1010339
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010234
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190622,
+    "name": "Captain Moby, Old Dog of the Sea",
+    "name_en": "Captain Moby, Old Dog of the Sea",
+    "name_zh": "“海上老狗”魔比船长",
+    "factories": [
+      1010278,
+      101262,
+      118729,
+      7919,
+      1010339
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010234
+      },
+      {
+        "AdditionalOutputCycle": 7,
+        "Amount": 1,
+        "Product": 1010249
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190625,
+    "name": "Illustrious Gemologist",
+    "name_en": "Illustrious Gemologist",
+    "name_zh": "杰出的宝石学家",
+    "factories": [
+      1010328
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010233,
+        "OldInput": 1010249
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190626,
+    "name": "Goldsmith Gilbert",
+    "name_en": "Goldsmith Gilbert",
+    "name_zh": "金匠吉尔伯特",
+    "factories": [
+      1010328
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010233,
+        "OldInput": 1010249
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190627,
+    "name": "François Strindberg, Crown Jeweller",
+    "name_en": "François Strindberg, Crown Jeweller",
+    "name_zh": "“皇家珠宝工匠”法兰索瓦·史特林堡",
+    "factories": [
+      1010328
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010246
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": null,
+        "OldInput": 1010256
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190628,
+    "name": "Baker",
+    "name_en": "Baker",
+    "name_zh": "烘焙师",
+    "factories": [
+      1010291
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010192,
+        "OldInput": 1010235
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190630,
+    "name": "Fine Cake Decorator",
+    "name_en": "Fine Cake Decorator",
+    "name_zh": "优质蛋糕装饰师",
+    "factories": [
+      1010291
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010258
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190632,
+    "name": "Marie-Antoine, Pâtissier Royale",
+    "name_en": "Marie-Antoine, Pâtissier Royale",
+    "name_zh": "“皇家糕点师”玛莉安托涅",
+    "factories": [
+      1010291
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 6,
+        "Amount": 1,
+        "Product": 120014
+      },
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010258
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190642,
+    "name": "Torcedor Lucia",
+    "name_en": "Torcedor Lucia",
+    "name_zh": "卷烟师露西娅",
+    "factories": [
+      1010342
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010196,
+        "OldInput": 1010242
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190643,
+    "name": "Victor Perfecto, Cigar Daddy",
+    "name_en": "Victor Perfecto, Cigar Daddy",
+    "name_zh": "“雪茄老爹”维克特·波菲克多",
+    "factories": [
+      1010342
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190689,
+    "name": "Pedologist",
+    "name_en": "Pedologist",
+    "name_zh": "土壤学家",
+    "factories": [
+      1010329,
+      1010330,
+      101270,
+      24798,
+      25003
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010254
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190690,
+    "name": "Arborist",
+    "name_en": "Arborist",
+    "name_zh": "树艺家",
+    "factories": [
+      1010332,
+      1010333,
+      1010331,
+      101251,
+      101263,
+      25009,
+      25006,
+      25005
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010252
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190691,
+    "name": "Mrs.Brown the Cultivator",
+    "name_en": "Mrs. Brown the Cultivator",
+    "name_zh": "耕种者布朗太太",
+    "factories": [
+      1010329,
+      1010330,
+      101270,
+      24798,
+      25003,
+      5814
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 11,
+        "Amount": 1,
+        "Product": 1010254
+      },
+      {
+        "AdditionalOutputCycle": 12,
+        "Amount": 1,
+        "Product": 1010255
+      },
+      {
+        "AdditionalOutputCycle": 13,
+        "Amount": 1,
+        "Product": 1010253
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190692,
+    "name": "Horticulturalist Hermann",
+    "name_en": "Horticulturalist Hermann",
+    "name_zh": "园艺师赫曼",
+    "factories": [
+      1010332,
+      1010333,
+      1010331,
+      101251,
+      101263,
+      25005,
+      25006,
+      25009,
+      5463
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 12,
+        "Amount": 1,
+        "Product": 1010198
+      },
+      {
+        "AdditionalOutputCycle": 11,
+        "Amount": 1,
+        "Product": 1010195
+      },
+      {
+        "AdditionalOutputCycle": 13,
+        "Amount": 1,
+        "Product": 120014
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190693,
+    "name": "Dr. Ali Al-Zahir, the Botanical Director",
+    "name_en": "Dr. Ali Al-Zahir, the Botanical Director",
+    "name_zh": "“植物学主任”阿里·阿尔萨希尔博士",
+    "factories": [
+      1010329,
+      1010330,
+      1010331,
+      1010332,
+      1010333,
+      101251,
+      101263,
+      101270,
+      24798,
+      25003,
+      25005,
+      25006,
+      25009,
+      25019,
+      25020,
+      25128,
+      5463,
+      5814
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 16,
+        "Amount": 1,
+        "Product": 1010198
+      },
+      {
+        "AdditionalOutputCycle": 13,
+        "Amount": 1,
+        "Product": 1010195
+      },
+      {
+        "AdditionalOutputCycle": 17,
+        "Amount": 1,
+        "Product": 120014
+      },
+      {
+        "AdditionalOutputCycle": 14,
+        "Amount": 1,
+        "Product": 1010192
+      },
+      {
+        "AdditionalOutputCycle": 15,
+        "Amount": 1,
+        "Product": 1010194
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190742,
+    "name": "Park Ranger",
+    "name_en": "Park Ranger",
+    "name_zh": "公园护林员",
+    "factories": [
+      1010298,
+      114705,
+      1345
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010255
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190737,
+    "name": "Expert Hunter",
+    "name_en": "Expert Hunter",
+    "name_zh": "专业猎人",
+    "factories": [
+      1010558
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010197
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190738,
+    "name": "Miss Rodriguez the Conservationist",
+    "name_en": "Miss Rodriguez, the Conservationist",
+    "name_zh": "“保育人士”罗德里格斯女士",
+    "factories": [
+      1010266,
+      101260,
+      122963,
+      1010298,
+      114705,
+      1345
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010253
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190743,
+    "name": "Wild Frontiersman Steen",
+    "name_en": "Wild Frontiersman Steen",
+    "name_zh": "“野地拓荒者”史丁",
+    "factories": [
+      1010558
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010193
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190750,
+    "name": "Yvonne the Yeowoman",
+    "name_en": "Yvonne the Yeowoman",
+    "name_zh": "自耕农伊冯娜",
+    "factories": [
+      1010265,
+      1010264,
+      25019
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010216
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190751,
+    "name": "Medal-Winning Producer",
+    "name_en": "Medal-Winning Producer",
+    "name_zh": "获奖农夫",
+    "factories": [
+      1010262,
+      100654,
+      100655,
+      25128
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 120016
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 190761,
+    "name": "Jörg von Malching, Augur of the Auric",
+    "name_en": "Jörg von Malching, Augur of the Auric",
+    "name_zh": "“金之钻头”约尔格·冯·马尔钦",
+    "factories": [
+      1010304,
+      1010305,
+      1010307,
+      1010308,
+      1010309,
+      101311,
+      1308,
+      1353,
+      1388,
+      1390
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 6,
+        "Amount": 1,
+        "Product": 1010233
+      },
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 1,
+        "Product": 1010566
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191309,
+    "name": "Optometrist Otto",
+    "name_en": "Optometrist Otto",
+    "name_zh": "验光师奥多",
+    "factories": [
+      101250
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010241
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191310,
+    "name": "Gerhard Fuchs, of the Patent Eyeglass.",
+    "name_en": "Gerhard Fuchs, of the Patent Eyeglass.",
+    "name_zh": "“专利眼镜”的葛尔哈德·福契斯",
+    "factories": [
+      101250
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010246
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 120008,
+        "OldInput": 1010204
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191318,
+    "name": "Perfumier Prunella",
+    "name_en": "Perfumier Prunella",
+    "name_zh": "香氛师普涅拉",
+    "factories": [
+      1010281
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 120008,
+        "OldInput": 1010234
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191319,
+    "name": "Hervé Savonne, Suppressor of Grime",
+    "name_en": "Hervé Savonne, Suppressor of Grime",
+    "name_zh": "赫维·萨文，脏污的抑制者",
+    "factories": [
+      1010281
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010222
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191323,
+    "name": "Chronometrist Chiara",
+    "name_en": "Chronometrist Chiara",
+    "name_zh": "测时学家奇亚拉",
+    "factories": [
+      1010324
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010204,
+        "OldInput": 1010249
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191324,
+    "name": "Hans Klein, Old Grandfather Time",
+    "name_en": "Hans Klein, Old Grandfather Time",
+    "name_zh": "“光阴耆老”汉斯·克莱恩",
+    "factories": [
+      1010324
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010250
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191327,
+    "name": "Fine Couturier",
+    "name_en": "Fine Couturier",
+    "name_zh": "高级时装裁缝",
+    "factories": [
+      1010315
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010210
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191348,
+    "name": "Costume Designer",
+    "name_en": "Costume Designer",
+    "name_zh": "服装设计师",
+    "factories": [
+      1010325
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010197,
+        "OldInput": 1010240
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191328,
+    "name": "Lily the Fashion Designer",
+    "name_en": "Lily the Fashion Designer",
+    "name_zh": "流行服装设计师莉莉",
+    "factories": [
+      1010315,
+      1010325,
+      118734
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 120043
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 192039,
+    "name": "Master Craftsman Franke",
+    "name_en": "Master Craftsman Franke",
+    "name_zh": "“工艺名人”法兰克",
+    "factories": [
+      1010325
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 12,
+        "Amount": 1,
+        "Product": 120043
+      },
+      {
+        "AdditionalOutputCycle": 12,
+        "Amount": 1,
+        "Product": 1010237
+      },
+      {
+        "AdditionalOutputCycle": 12,
+        "Amount": 1,
+        "Product": 120037
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010227,
+        "OldInput": 1010209
+      },
+      {
+        "NewInput": 1010197,
+        "OldInput": 1010240
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191329,
+    "name": "Lady Jane Smythe, Queen of Haute Couture",
+    "name_en": "Lady Jane Smythe, Queen of Haute Couture",
+    "name_zh": "“精品时装女王”珍·丝米诗夫人",
+    "factories": [
+      1010315,
+      1010325,
+      5933
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 6,
+        "Amount": 1,
+        "Product": 120043
+      },
+      {
+        "AdditionalOutputCycle": 6,
+        "Amount": 1,
+        "Product": 120037
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191345,
+    "name": "Modiste",
+    "name_en": "Modiste",
+    "name_zh": "时尚女装裁缝",
+    "factories": [
+      101266
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010210
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191349,
+    "name": "Miliner",
+    "name_en": "Milliner",
+    "name_zh": "女帽工匠",
+    "factories": [
+      101273
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 120036,
+        "OldInput": 120044
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191346,
+    "name": "Mariana the Master Stylist",
+    "name_en": "Mariana the Master Stylist",
+    "name_zh": "“造型大师”玛丽安娜",
+    "factories": [
+      101266,
+      101273,
+      118733,
+      5933
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010237
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191347,
+    "name": "Cristobal Taffeta, The Trendsetter",
+    "name_en": "Cristobal Taffeta, The Trendsetter",
+    "name_zh": "“潮流领导者”克里斯多博·塔菲达",
+    "factories": [
+      101266,
+      101273,
+      5933
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010237
+      },
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010247
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191331,
+    "name": "Chocolatier",
+    "name_en": "Chocolatier",
+    "name_zh": "巧克力师傅",
+    "factories": [
+      1010341
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191332,
+    "name": "Quality Chocolatier",
+    "name_en": "Quality Chocolatier",
+    "name_zh": "优质巧克力师傅",
+    "factories": [
+      1010341
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 120032
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 120031,
+        "OldInput": 1010239
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191356,
+    "name": "Master Confectioner",
+    "name_en": "Master Confectioner",
+    "name_zh": "甜品大师",
+    "factories": [
+      101264
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010258
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010254,
+        "OldInput": 120042
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191333,
+    "name": "Charlotte the Chocoholic",
+    "name_en": "Charlotte the Chocoholic",
+    "name_zh": "“巧克力狂人”夏洛特",
+    "factories": [
+      1010341,
+      101264,
+      5459
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010239
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191334,
+    "name": "Gennaro Garibaldi, Chocolatier by Royal Appointment",
+    "name_en": "Gennaro Garibaldi, Chocolatier by Royal Appointment",
+    "name_zh": "“皇家御用巧克力师傅”杰纳罗·加里波底",
+    "factories": [
+      1010341,
+      101264,
+      5459
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010239
+      },
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010257
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191375,
+    "name": "Magnetist",
+    "name_en": "Magnetist",
+    "name_zh": "磁力学家",
+    "factories": [
+      100780,
+      5164
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010566
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191353,
+    "name": "Science Whizz",
+    "name_en": "Science Whizz",
+    "name_zh": "科学奇才",
+    "factories": [
+      1010286,
+      1010326
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010243
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191376,
+    "name": "Leading Electrical Engineer",
+    "name_en": "Leading Electrical Engineer",
+    "name_zh": "顶尖电气工程师",
+    "factories": [
+      100780,
+      5164
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010566
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191354,
+    "name": "Johan the Inventor",
+    "name_en": "Johan the Inventor",
+    "name_zh": "“发明家”尤汉",
+    "factories": [
+      1010326
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010196,
+        "OldInput": 1010242
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191355,
+    "name": "Prof. Ram Devi, The Bundle of Energy",
+    "name_en": "Prof. Ram Devi, The Bundle of Energy",
+    "name_zh": "“浑身是劲”拉姆·德维教授",
+    "factories": [
+      1010286,
+      1010326,
+      5828,
+      5862
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 16,
+        "Amount": 1,
+        "Product": 1010246
+      },
+      {
+        "AdditionalOutputCycle": 14,
+        "Amount": 1,
+        "Product": 120030
+      },
+      {
+        "AdditionalOutputCycle": 15,
+        "Amount": 1,
+        "Product": 1010245
+      },
+      {
+        "AdditionalOutputCycle": 17,
+        "Amount": 1,
+        "Product": 1010225
+      },
+      {
+        "AdditionalOutputCycle": 13,
+        "Amount": 1,
+        "Product": 1010206
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191369,
+    "name": "Coffee Sommelier",
+    "name_en": "Coffee Sommelier",
+    "name_zh": "咖啡侍者",
+    "factories": [
+      101252
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191370,
+    "name": "Cecilia the Coffeessieur",
+    "name_en": "Cecilia the Coffeessieur",
+    "name_zh": "“咖啡精灵”瑟西莉娅",
+    "factories": [
+      101252,
+      124738
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010258
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191371,
+    "name": "Marco de la Mocha, Crusher of Beans",
+    "name_en": "Marco de la Mocha, Crusher of Beans",
+    "name_zh": "“碾豆者”马尔可·摩卡",
+    "factories": [
+      101252,
+      124738
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 120031
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191383,
+    "name": "Brother Hilarius, Purveyor of Monastic Mixtures",
+    "name_en": "Brother Hilarius, Purveyor of Monastic Mixtures",
+    "name_zh": "“修道院琼浆供应商”郝孝修士",
+    "factories": [
+      1010294,
+      1010292,
+      25350,
+      25064
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010257
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191386,
+    "name": "Mole Master",
+    "name_en": "Mole Master",
+    "name_zh": "莫雷酱大师",
+    "factories": [
+      101271
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 120042,
+        "OldInput": 1010193
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191387,
+    "name": "Kantyi of the Quinoa",
+    "name_en": "Kantyi of the Quinoa",
+    "name_zh": "“藜麦”的康特伊",
+    "factories": [
+      101271,
+      5458
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191402,
+    "name": "Tlayolotl Savor, King of the Corn",
+    "name_en": "Tlayolotl Savor, King of the Corn",
+    "name_zh": "“玉米之王”特拉由洛提·萨佛",
+    "factories": [
+      101271
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 120033
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 120041,
+        "OldInput": 120034
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191403,
+    "name": "Charcutier",
+    "name_en": "Charcutier",
+    "name_zh": "屠夫",
+    "factories": [
+      1010316
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010234
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191401,
+    "name": "Chantelle the Charcutier",
+    "name_en": "Chantelle the Charcutier",
+    "name_zh": "熟食冷肉贩香黛尔",
+    "factories": [
+      1010316
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010234
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191388,
+    "name": "Maxime Graves, Delicatesseur Extraordinaire",
+    "name_en": "Maxime Graves, Delicatesseur Extraordinaire",
+    "name_zh": "“极致高级熟食冷肉贩”麦克席梅·格雷夫斯",
+    "factories": [
+      1010316
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010215
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010193,
+        "OldInput": 1010199
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191404,
+    "name": "Pantry Chef",
+    "name_en": "Pantry Chef",
+    "name_zh": "凉菜大厨",
+    "factories": [
+      1010295
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191406,
+    "name": "Chef Michel",
+    "name_en": "Chef Michel",
+    "name_zh": "米歇尔大厨",
+    "factories": [
+      1010295
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010238
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010199,
+        "OldInput": 1010215
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191407,
+    "name": "Mrs. Mayson, The Very Good Housekeeper",
+    "name_en": "Mrs. Mayson, The Very Good Housekeeper",
+    "name_zh": "“绝佳管家”梅森太太",
+    "factories": [
+      1010295
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 120035
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010235,
+        "OldInput": 1010227
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191400,
+    "name": "Recipe Archivist",
+    "name_en": "Recipe Archivist",
+    "name_zh": "食谱保管员",
+    "factories": [
+      1010293
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010199,
+        "OldInput": 1010193
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191405,
+    "name": "Tatiana the Taste-tester",
+    "name_en": "Tatiana the Taste-Tester",
+    "name_zh": "“品尝员”塔提安娜",
+    "factories": [
+      1010293
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191408,
+    "name": "Marcel Forcas, Celebrity Chef",
+    "name_en": "Marcel Forcas, Celebrity Chef",
+    "name_zh": "明星大厨马歇尔·佛卡斯",
+    "factories": [
+      1010293
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010238
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010199,
+        "OldInput": 1010193
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191418,
+    "name": "Steam Engineer",
+    "name_en": "Steam Engineer",
+    "name_zh": "蒸汽工程师",
+    "factories": [
+      1010303
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010245
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191419,
+    "name": "Draughtswoman",
+    "name_en": "Draughtswoman",
+    "name_zh": "女制图员",
+    "factories": [
+      1010323,
+      1010284
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191420,
+    "name": "Susannah the Steam Engineer",
+    "name_en": "Susannah the Steam Engineer",
+    "name_zh": "蒸汽工程师苏珊娜",
+    "factories": [
+      1010303
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010208
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010243,
+        "OldInput": 1010224
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191424,
+    "name": "Dario the Mechanical Engineer ",
+    "name_en": "Dario the Mechanical Engineer",
+    "name_zh": "机械工程师达利欧",
+    "factories": [
+      1010323,
+      1010284
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 1010246
+      },
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 1010248
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010227,
+        "OldInput": 1010219
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191422,
+    "name": "Bruno Ironbright, Engineering Giant",
+    "name_en": "Bruno Ironbright, Engineering Giant",
+    "name_zh": "“工程巨人”布鲁诺·艾蓉布莱特",
+    "factories": [
+      1010323,
+      1010284,
+      1010303,
+      5659,
+      5862,
+      5658,
+      6083
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010223
+      },
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010224
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191425,
+    "name": "Carpenter",
+    "name_en": "Carpenter",
+    "name_zh": "木匠",
+    "factories": [
+      100451,
+      1010285,
+      1010289,
+      1010320,
+      1010326,
+      101261,
+      101296
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 120008
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191428,
+    "name": "Glass Maker",
+    "name_en": "Glass Maker",
+    "name_zh": "玻璃工",
+    "factories": [
+      1010285
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010228,
+        "OldInput": 1010241
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191430,
+    "name": "Master Craftsman Morris",
+    "name_en": "Master Craftsman Morris",
+    "name_zh": "“工艺名人”莫里斯",
+    "factories": [
+      100451,
+      1010285,
+      1010289,
+      1010320,
+      1010326,
+      101261,
+      101296
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010256
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191431,
+    "name": "Seraphim Papadikas, The Window Dresser",
+    "name_en": "Seraphim Papadikas, The Window Dresser",
+    "name_zh": "“珠窗网户”赛拉费姆·帕帕迪卡斯",
+    "factories": [
+      100451,
+      1010285,
+      1010289,
+      1010320,
+      1010326,
+      101261,
+      101296
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010242
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191462,
+    "name": "Cementer",
+    "name_en": "Cementer",
+    "name_zh": "水泥工",
+    "factories": [
+      1010280
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010201,
+        "OldInput": 1010231
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191463,
+    "name": "General Foreman",
+    "name_en": "General Foreman",
+    "name_zh": "总工头",
+    "factories": [
+      1010283,
+      101268,
+      114467,
+      1010280
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010218
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191465,
+    "name": "François Thorne, The Industrial Reinforcer",
+    "name_en": "François Thorne, The Industrial Reinforcer",
+    "name_zh": "“工业巩固者”法兰索瓦·索涅",
+    "factories": [
+      1010283,
+      1010280
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010242
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191583,
+    "name": "Rodrigo the Ranchero",
+    "name_en": "Rodrigo the Ranchero",
+    "name_zh": "牧场工人罗德里哥",
+    "factories": [
+      1010263,
+      1010267,
+      1010269,
+      101269,
+      101272,
+      114456,
+      114439,
+      5457
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010193
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191584,
+    "name": "Mark van der Mark, Breeder of Shepherd Dogs",
+    "name_en": "Mark van der Mark, Breeder of Shepherd Dogs",
+    "name_zh": "“牧羊犬饲养员”马克·范·德·马克",
+    "factories": [
+      1010263,
+      1010267,
+      1010269,
+      101269,
+      101272,
+      114456,
+      114439,
+      5457
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 120036
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191590,
+    "name": "Grigor the Geologist",
+    "name_en": "Grigor the Geologist",
+    "name_zh": "地质学家格里郭",
+    "factories": [
+      100416,
+      101267,
+      1010310,
+      1010560,
+      1010309,
+      1308
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010256
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 191591,
+    "name": "Steven MacLeod, Geological Surveyor",
+    "name_en": "Steven MacLeod, Geological Surveyor",
+    "name_zh": "“地质探测员”史蒂芬·麦克李德",
+    "factories": [
+      100416,
+      101267,
+      1010310,
+      1010560,
+      1010309,
+      117743,
+      1308
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010256
+      },
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010233
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 192443,
+    "name": "Sir Lewis Brindley the Chemist",
+    "name_en": "Sir Lewis Brindley, the Chemist",
+    "name_zh": "化学家路易斯·布尔德利爵士",
+    "factories": [
+      1010294,
+      6594
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010257
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 193187,
+    "name": "Alexander Hancock",
+    "name_en": "Alexander Hancock",
+    "name_zh": "亚历山大·汉考克",
+    "factories": [
+      1010262,
+      1010264,
+      1010265,
+      100655,
+      100654,
+      25019
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 1010195
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116162,
+    "name": "Fat Chunk Candle Maker",
+    "name_en": "Fat Chunk Candle Maker",
+    "name_zh": "大块蜡烛制作师",
+    "factories": [
+      112679
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010230,
+        "OldInput": 1010204
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116163,
+    "name": "Zappy Battery #2205",
+    "name_en": "Zappy Battery #2205",
+    "name_zh": "放电电池 #2205",
+    "factories": [
+      114751
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 120008,
+        "OldInput": 1010226
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116164,
+    "name": "Gløgg Splurger",
+    "name_en": "Gløgg Splurger",
+    "name_zh": "香料酒喷洒器",
+    "factories": [
+      114703,
+      114705
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010216
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116165,
+    "name": "The Uncanny Pocket Cannery",
+    "name_en": "The Uncanny Pocket Cannery",
+    "name_zh": "神秘口袋罐头工厂",
+    "factories": [
+      112668
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010217
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116167,
+    "name": "Gritty Gas Extractor",
+    "name_en": "Gritty Gas Extractor",
+    "name_zh": "布满泥沙的天然气开采机",
+    "factories": [
+      112690
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010229
+      },
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010230
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116185,
+    "name": "Cola Mola Wola Machine",
+    "name_en": "Cola Mola Wola Machine",
+    "name_zh": "可乐摸乐我乐机",
+    "factories": [
+      100659,
+      1010340,
+      124737,
+      24801,
+      6594
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 10,
+        "Amount": 1,
+        "Product": 120032
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116187,
+    "name": "The \"Country Bumpkin\" Cigar Roller",
+    "name_en": "The \"Country Bumpkin\" Cigar Roller",
+    "name_zh": "“乡巴佬”卷烟器",
+    "factories": [
+      1010262,
+      1010264,
+      1010265,
+      100655,
+      100654,
+      1010329,
+      1010330,
+      1010331,
+      1010332,
+      1010333,
+      101251,
+      101263,
+      101270,
+      114448,
+      114447,
+      114450,
+      114451,
+      114452,
+      114453,
+      24798,
+      25003,
+      25005,
+      25006,
+      25009,
+      25019,
+      25020,
+      25128,
+      5463,
+      5814
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 25,
+        "Amount": 1,
+        "Product": 1010259
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116189,
+    "name": "The Bizarro-Balloono-Magn8",
+    "name_en": "The Bizarro-Balloono-\nMagn8",
+    "name_zh": "奇异—气球—磁铁",
+    "factories": [
+      1010304,
+      1010305,
+      1010307,
+      1010308,
+      101311,
+      1353,
+      1308,
+      1390,
+      1388
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 1,
+        "Product": 1010227
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116190,
+    "name": "Golden Harvester From The Future",
+    "name_en": "Golden Harvester From The Future",
+    "name_zh": "来自未来的黄金收割机",
+    "factories": [
+      1010262,
+      1010264,
+      1010265,
+      100655,
+      100654,
+      1010329,
+      1010330,
+      1010331,
+      1010332,
+      1010333,
+      101251,
+      101263,
+      101270,
+      114448,
+      114447,
+      114450,
+      114451,
+      114452,
+      114453,
+      24798,
+      25003,
+      25005,
+      25006,
+      25009,
+      25019,
+      25020,
+      25128,
+      5463,
+      5814
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 25,
+        "Amount": 1,
+        "Product": 1010233
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 24806,
+    "name": "Producing Dung",
+    "name_en": "Producing Dung",
+    "name_zh": "正在制造粪便",
+    "factories": [
+      101269,
+      101272,
+      5457
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 24807
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 7225,
+    "name": "Bait Specialist",
+    "name_en": "Bait Specialist",
+    "name_zh": "诱饵专家",
+    "factories": [
+      112667,
+      112673,
+      116034
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 112695
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010193,
+        "OldInput": 1955
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 8347,
+    "name": "Dr. Íñigo Flores",
+    "name_en": "Dr. Íñigo Flores",
+    "name_zh": "伊倪侯·弗罗瑞博士",
+    "factories": [
+      5814,
+      5463
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 8348,
+    "name": "Valentina Álvarez",
+    "name_en": "Valentina Álvarez",
+    "name_zh": "瓦伦廷娜·阿尔瓦瑞",
+    "factories": [
+      1010263,
+      101269,
+      114439
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 5385
+      },
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 5383
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 8351,
+    "name": "Maria Maravilla",
+    "name_en": "Maria Maravilla",
+    "name_zh": "玛利亚·马拉维拉",
+    "factories": [
+      1010303
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010225
+      },
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 5391
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 5390,
+        "OldInput": 1010224
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 8355,
+    "name": "Salvador, the Stalwart",
+    "name_en": "Salvador, the Stalwart",
+    "name_zh": "仆人萨尔瓦多",
+    "factories": [
+      1010342,
+      1010341,
+      101252,
+      135185,
+      135224,
+      135134,
+      1418,
+      5828
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 8356,
+    "name": "Pedro, Captain of the \"Panama\"",
+    "name_en": "Pedro, Captain of the \"Panama\"",
+    "name_zh": "佩德罗，“巴拿马”的船长",
+    "factories": [
+      1010278,
+      101262,
+      118729,
+      7919
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 7,
+        "Amount": 1,
+        "Product": 5380
+      },
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010200
+      },
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 120042
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112879,
+    "name": "Mechanical Panner",
+    "name_en": "Mechanical Panner",
+    "name_zh": "机械追击手",
+    "factories": [
+      1010560
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 10,
+        "Amount": 1,
+        "Product": 1010233
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112880,
+    "name": "Gyroscopic Gold Panner",
+    "name_en": "Gyroscopic Gold Panner",
+    "name_zh": "陀螺仪黄金追击手",
+    "factories": [
+      1010560
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 1010233
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112881,
+    "name": "Prospector Of Auspiciousness",
+    "name_en": "Prospector Of Auspiciousness",
+    "name_zh": "招财大师",
+    "factories": [
+      1010560
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 6,
+        "Amount": 1,
+        "Product": 1010233
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112882,
+    "name": "Ore Extractor",
+    "name_en": "Ore Extractor",
+    "name_zh": "矿石开采机",
+    "factories": [
+      1010304,
+      1010305,
+      1010307,
+      1010308,
+      101311,
+      1353,
+      1308,
+      1390,
+      1388
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010230
+      },
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010229
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112883,
+    "name": "Extra Ore Extractor",
+    "name_en": "Extra Ore Extractor",
+    "name_zh": "强化矿石开采机",
+    "factories": [
+      1010304,
+      1010305,
+      1010307,
+      1010308,
+      101311,
+      1353,
+      1308,
+      1390,
+      1388
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010230
+      },
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010229
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112884,
+    "name": "Extractor of Ore-someness",
+    "name_en": "Extractor of Ore-someness",
+    "name_zh": "最强矿石开采机",
+    "factories": [
+      1010304,
+      1010305,
+      1010307,
+      1010308,
+      101311,
+      1353,
+      1308,
+      1390,
+      1388
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010230
+      },
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010229
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112885,
+    "name": "Oily Sucker",
+    "name_en": "Oily Sucker",
+    "name_zh": "抽油机",
+    "factories": [
+      101331,
+      1010561
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 1,
+        "Product": 1010566
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112886,
+    "name": "Oily Super-Sucker",
+    "name_en": "Oily Super-Sucker",
+    "name_zh": "超级抽油机",
+    "factories": [
+      101331,
+      1010561
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 2,
+        "Product": 1010566
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 112887,
+    "name": "Extra Virgin Oily Sucker",
+    "name_en": "Extra Virgin Oily Sucker",
+    "name_zh": "特级初榨抽油机",
+    "factories": [
+      101331,
+      1010561
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 4,
+        "Product": 1010566
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 113799,
+    "name": "Susannah Brightwoman, A Glimmer In The Darkness",
+    "name_en": "Susannah Brightwoman, A Glimmer In The Darkness",
+    "name_zh": "黑暗中的微光——光明之女苏珊娜",
+    "factories": [
+      1010324,
+      1010328
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 1010249
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116132,
+    "name": "Practised Inuit Seamster",
+    "name_en": "Practised Inuit Seamster",
+    "name_zh": "老练的因纽特裁缝师",
+    "factories": [
+      112672,
+      112675
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 112696
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116144,
+    "name": "Taliriktug The Husky-Voiced",
+    "name_en": "Taliriktug The Husky-Voiced",
+    "name_zh": "沙哑之声塔里利图",
+    "factories": [
+      112676,
+      112682
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 6,
+        "Amount": 1,
+        "Product": 112694
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116152,
+    "name": "Toklo the Trapper",
+    "name_en": "Toklo the Trapper",
+    "name_zh": "陷阱捕兽者托克洛",
+    "factories": [
+      112666,
+      112674,
+      112667,
+      112673
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 7,
+        "Amount": 1,
+        "Product": 112697
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116153,
+    "name": "Naaqtuuq the Sled-Builder",
+    "name_en": "Naaqtuuq the Sled-Builder",
+    "name_zh": "造雪橇工纳克杜克",
+    "factories": [
+      114703,
+      112681,
+      112680
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010196
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 116154,
+    "name": "Sandro The Nature Chef",
+    "name_en": "Sandro the Nature Chef",
+    "name_zh": "天然主厨山德罗",
+    "factories": [
+      112668
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 7,
+        "Amount": 1,
+        "Product": 112702
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125112,
+    "name": "Expert Grazer",
+    "name_en": "Expert Grazer",
+    "name_zh": "专业牧人",
+    "factories": [
+      114456,
+      114439
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 114371
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125118,
+    "name": "Tea Selector",
+    "name_en": "Tea Selector",
+    "name_zh": "茶叶挑选员",
+    "factories": [
+      114468
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 114365,
+        "OldInput": 114364
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125122,
+    "name": "Aaden Issack, World-Famous Enbesan Chef",
+    "name_en": "Aaden Issack, World-Famous Enbesan Chef",
+    "name_zh": "阿登·艾萨克，世界闻名的安贝沙大厨",
+    "factories": [
+      114471
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 114359
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 114357,
+        "OldInput": 118728
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125124,
+    "name": "Enbesan Bishop",
+    "name_en": "Enbesan Bishop",
+    "name_zh": "安贝沙主教",
+    "factories": [
+      114464
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 1010208,
+        "OldInput": 117701
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125128,
+    "name": "Magan the Master Craftsman",
+    "name_en": "Magan, the Master Craftsman",
+    "name_zh": "“工艺名人”马甘",
+    "factories": [
+      114469,
+      118725
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125129,
+    "name": "Wahenoor the Paper Mill Pro",
+    "name_en": "Wahenoor, the Paper Mill Pro",
+    "name_zh": "“造纸专家”瓦黑努尔",
+    "factories": [
+      117744
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 114356,
+        "OldInput": 120008
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125133,
+    "name": "Giorgis the Eminent Hymnodist",
+    "name_en": "Giorgis, the Eminent Hymnodist",
+    "name_zh": "乔吉斯，名声显赫的赞美诗人",
+    "factories": [
+      114470
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 117698
+      },
+      {
+        "AdditionalOutputCycle": 10,
+        "Amount": 1,
+        "Product": 117699
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125138,
+    "name": "Paul Poiret, Shocking Fashion Designer",
+    "name_en": "Paul Poiret, Shocking Fashion Designer",
+    "name_zh": "保罗·普瓦烈，令人震惊的时尚设计师",
+    "factories": [
+      118734
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 10,
+        "Amount": 1,
+        "Product": 120037
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 125139,
+    "name": "Bumm Brimmell, The Original Dandy",
+    "name_en": "Bumm Brimmell, the Original Dandy",
+    "name_zh": "邦姆·布尔默，最初的品味家",
+    "factories": [
+      118733
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 8,
+        "Amount": 1,
+        "Product": 114430
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010199,
+        "OldInput": 114357
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136739,
+    "name": "Interspecies Grafting ",
+    "name_en": "Interspecies Grafting",
+    "name_zh": "种间嫁接",
+    "factories": [
+      133004,
+      133030,
+      133031,
+      133496,
+      134614,
+      135085,
+      135088
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 133097
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136746,
+    "name": "Re-Rendering",
+    "name_en": "Re-Rendering",
+    "name_zh": "重新精炼",
+    "factories": [
+      132786,
+      133533,
+      24805,
+      6631
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 7,
+        "Amount": 1,
+        "Product": 1010232
+      },
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010234
+      },
+      {
+        "AdditionalOutputCycle": 11,
+        "Amount": 1,
+        "Product": 1010222
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136647,
+    "name": "Marie-Louise Carême, Chef de Cuisine ",
+    "name_en": "Marie-Louise Carême, Chef de Cuisine",
+    "name_zh": "玛丽露易丝·卡雷姆，主厨",
+    "factories": [
+      132781,
+      132752,
+      133342,
+      133343,
+      133345,
+      133346,
+      132780,
+      132747,
+      132750,
+      133339,
+      133340,
+      133341,
+      132782,
+      132753,
+      133347,
+      133348,
+      133349,
+      133350,
+      6136,
+      6137,
+      6138
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 1010217
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136649,
+    "name": "Entremetier",
+    "name_en": "Entremetier",
+    "name_zh": "蔬菜厨师",
+    "factories": [
+      132781,
+      132752,
+      133342,
+      133343,
+      133345,
+      133346,
+      132780,
+      132747,
+      132750,
+      133339,
+      133340,
+      133341,
+      132782,
+      132753,
+      133347,
+      133348,
+      133349,
+      133350,
+      6136,
+      6137,
+      6138
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 133183
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 958,
+    "name": "Combustion Chemist",
+    "name_en": "Combustion Chemist",
+    "name_zh": "燃烧化学家",
+    "factories": [
+      1010297,
+      835,
+      6080
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 112706,
+        "OldInput": 1010226
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1772,
+    "name": "Arctic Gas Expert",
+    "name_en": "Arctic Gas Expert",
+    "name_zh": "北极天然气专家",
+    "factories": [
+      116029
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 1,
+        "Product": 112706
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1414,
+        "OldInput": 1591
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1964,
+    "name": "Animal Nutritionist",
+    "name_en": "Animal Nutritionist",
+    "name_zh": "动物营养学家",
+    "factories": [
+      1010263,
+      1010267,
+      1010269
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 24807
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1897,
+    "name": "Synthetic Chemist",
+    "name_en": "Synthetic Chemist",
+    "name_zh": "合成化学家",
+    "factories": [
+      24805
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 1,
+        "Amount": 14,
+        "Product": 24808
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 112706,
+        "OldInput": 24807
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1966,
+    "name": " Enbesan Animal Nutritionist ",
+    "name_en": "Enbesan Animal Nutritionist",
+    "name_zh": "安贝沙动物营养学家",
+    "factories": [
+      114439,
+      114456
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "Product": 24807
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1961,
+    "name": "Tropical Pedologist",
+    "name_en": "Tropical Pedologist",
+    "name_zh": "热带土壤学家",
+    "factories": [
+      133004,
+      133030,
+      133031,
+      134614
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 3,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 24807,
+        "OldInput": 1955
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1956,
+    "name": "Temperate Pedologist",
+    "name_en": "Temperate Pedologist",
+    "name_zh": "温带土壤学家",
+    "factories": [
+      133496,
+      135085,
+      135088
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 5,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 24807,
+        "OldInput": 1955
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1948,
+    "name": "Mad Mary, Dynamite Enthusiast",
+    "name_en": "Mad Mary, Dynamite Enthusiast",
+    "name_zh": "疯狂玛莉，炸药爱好者",
+    "factories": [
+      1010304,
+      1010305,
+      1010307,
+      1010308,
+      1010309
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 12,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1010222,
+        "OldInput": 1591
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 2223,
+    "name": "Helium Expert",
+    "name_en": "Helium Expert",
+    "name_zh": "氦气专家",
+    "factories": [
+      101311
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 840
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 1414,
+        "OldInput": 1591
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 2224,
+    "name": "Mineralogist",
+    "name_en": "Mineralogist",
+    "name_zh": "矿物学家",
+    "factories": [
+      100416,
+      101267
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 836
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 1895,
+    "name": "Military Logistician",
+    "name_en": "Military Logistician",
+    "name_zh": "军事物流学家",
+    "factories": [
+      1010299
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 838
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 836,
+        "OldInput": 1010219
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 8908,
+    "name": "Enbesan Envoy",
+    "name_en": "Enbesan Envoy",
+    "name_zh": "安贝沙使节",
+    "factories": [
+      6594,
+      5458,
+      5657,
+      114453,
+      114451,
+      114447,
+      5462
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 2,
+        "Amount": 1,
+        "ForceProductSameAsFactoryOutput": 1
+      }
+    ],
+    "replace_inputs": [
+      {
+        "NewInput": 114364,
+        "OldInput": 5383
+      },
+      {
+        "NewInput": 114368,
+        "OldInput": 5398
+      },
+      {
+        "NewInput": 114370,
+        "OldInput": 133095
+      }
+    ],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136823,
+    "name": "Get Rich Quick Vol II: What Shape is a Banana Anyway?",
+    "name_en": "Get Rich Quick Vol II: What Shape is a Banana Anyway?",
+    "name_zh": "快速致富第二册：香蕉到底是什么形状？",
+    "factories": [
+      133496,
+      133031,
+      135088,
+      100655
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010239
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136819,
+    "name": "Get Rich Quick Vol III: Pretty Polyculture",
+    "name_en": "Get Rich Quick Vol III: Pretty Polyculture",
+    "name_zh": "快速致富第三册：多文化之美",
+    "factories": [
+      133004,
+      133030,
+      133031,
+      134614,
+      1418
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 5,
+        "Amount": 1,
+        "Product": 120031
+      },
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 1010252
+      },
+      {
+        "AdditionalOutputCycle": 3,
+        "Amount": 1,
+        "Product": 1010254
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136827,
+    "name": "Get Rich Quick Vol IV: The Wasteland",
+    "name_en": "Get Rich Quick Vol IV: The Wasteland",
+    "name_zh": "快速致富第四册：荒地",
+    "factories": [
+      132777,
+      135185,
+      135418,
+      1010292,
+      1010294,
+      100659,
+      1010314,
+      101252,
+      1010340,
+      124737,
+      124738,
+      114456,
+      114468,
+      24801,
+      25064,
+      25126,
+      25350,
+      25508,
+      6594,
+      24805,
+      1418,
+      5459,
+      6631
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [
+      {
+        "AdditionalOutputCycle": 4,
+        "Amount": 1,
+        "Product": 135130
+      }
+    ],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 137631,
+    "name": "Get Rich Quick Vol VII: Automation Nation",
+    "name_en": "Get Rich Quick Vol VII: Automation Nation",
+    "name_zh": "快速致富第七册：自动化王国",
+    "factories": [
+      134622,
+      135148,
+      135361
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [],
+    "input_amount_upgrade": []
+  },
+  {
+    "guid": 136885,
+    "name": "Belinda San Pedro, Head of Arcade Acquisitions",
+    "name_en": "Belinda San Pedro, Head of Arcade Acquisitions",
+    "name_zh": "“购物中心主管”贝琳达·圣佩德罗",
+    "factories": [
+      135100,
+      135190,
+      135187,
+      135188,
+      135103,
+      135189,
+      135099,
+      135105,
+      135121,
+      135120,
+      135122,
+      135123,
+      134629,
+      135191,
+      134631,
+      135192,
+      135193,
+      135194
+    ],
+    "productivity_upgrade": 0,
+    "workforce_modifier": 0,
+    "additional_outputs": [],
+    "replace_inputs": [
+      {
+        "NewInput": 120008,
+        "OldInput": 135087
+      },
+      {
+        "NewInput": 120008,
+        "OldInput": 1010242
+      },
+      {
+        "NewInput": 1010234,
+        "OldInput": 133095
+      },
+      {
+        "NewInput": 1010227,
+        "OldInput": 1010219
+      },
+      {
+        "NewInput": 1010227,
+        "OldInput": 1010204
+      }
+    ],
+    "input_amount_upgrade": []
+  }
+]

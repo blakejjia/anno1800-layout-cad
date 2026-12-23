@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "th_post_office_optimal",
+    "stats": {
+      "status": "FEASIBLE",
+      "residences": 108,
+      "road_tiles": 253,
+      "upper_bound_residences": 143,
+      "wall_time_sec": 45.1
+    },
+    "valid": true,
+    "metrics": {
+      "building_count": 110,
+      "counts_by_kind": {
+        "post_office": 1,
+        "residence": 108,
+        "town_hall": 1
+      },
+      "road_tiles": 253,
+      "building_tiles": 1012,
+      "residence_tiles": 972,
+      "used_tiles": 1265,
+      "bounding_box": {
+        "width": 43,
+        "height": 42,
+        "area": 1806
+      },
+      "space_efficiency_used_over_bbox": 0.7004,
+      "residence_tile_ratio_over_used": 0.7684,
+      "max_building_power_road_distance": 50,
+      "max_road_power_distance": 50,
+      "coverage": {
+        "town_hall": {
+          "covered": 108,
+          "total": 108,
+          "max_center_distance": 19.962
+        },
+        "post_office": {
+          "covered": 108,
+          "total": 108,
+          "max_center_distance": 23.633
+        }
+      }
+    }
+  },
+  {
+    "slug": "th_post_box_optimal",
+    "stats": {
+      "status": "FEASIBLE",
+      "residences": 42,
+      "road_tiles": 97,
+      "upper_bound_residences": 47,
+      "wall_time_sec": 20.06
+    },
+    "valid": true,
+    "metrics": {
+      "building_count": 44,
+      "counts_by_kind": {
+        "post_box": 1,
+        "residence": 42,
+        "town_hall": 1
+      },
+      "road_tiles": 97,
+      "building_tiles": 395,
+      "residence_tiles": 378,
+      "used_tiles": 492,
+      "bounding_box": {
+        "width": 27,
+        "height": 26,
+        "area": 702
+      },
+      "space_efficiency_used_over_bbox": 0.7009,
+      "residence_tile_ratio_over_used": 0.7683,
+      "max_building_power_road_distance": 34,
+      "max_road_power_distance": 34,
+      "coverage": {
+        "town_hall": {
+          "covered": 42,
+          "total": 42,
+          "max_center_distance": 13.73
+        },
+        "post_box": {
+          "covered": 42,
+          "total": 42,
+          "max_center_distance": 12.0
+        }
+      }
+    }
+  }
+]

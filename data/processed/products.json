@@ -1,0 +1,1604 @@
+{
+  "1010017": {
+    "guid": 1010017,
+    "name": "Coins",
+    "name_en": "Coins",
+    "name_zh": "钱币"
+  },
+  "1010190": {
+    "guid": 1010190,
+    "name": "Influence",
+    "name_en": "Influence",
+    "name_zh": "影响力"
+  },
+  "25131": {
+    "guid": 25131,
+    "name": "Atole",
+    "name_en": "Atole",
+    "name_zh": "玉米粥"
+  },
+  "24807": {
+    "guid": 24807,
+    "name": "Dung",
+    "name_en": "Dung",
+    "name_zh": "粪便"
+  },
+  "24808": {
+    "guid": 24808,
+    "name": "Fertiliser",
+    "name_en": "Fertiliser",
+    "name_zh": "肥料"
+  },
+  "25506": {
+    "guid": 25506,
+    "name": "Hot Sauce",
+    "name_en": "Hot Sauce",
+    "name_zh": "辣酱"
+  },
+  "25546": {
+    "guid": 25546,
+    "name": "Hacienda",
+    "name_en": "Hacienda",
+    "name_zh": "庄园"
+  },
+  "103866": {
+    "guid": 103866,
+    "name": "Bundle of Letters",
+    "name_en": "Care Packages",
+    "name_zh": "补给包"
+  },
+  "120021": {
+    "guid": 120021,
+    "name": "Coal",
+    "name_en": "Coal",
+    "name_zh": "煤"
+  },
+  "1010566": {
+    "guid": 1010566,
+    "name": "Oil",
+    "name_en": "Oil",
+    "name_zh": "原油"
+  },
+  "120022": {
+    "guid": 120022,
+    "name": "Electricity",
+    "name_en": "Electricity",
+    "name_zh": "电力"
+  },
+  "119392": {
+    "guid": 119392,
+    "name": "Research Points",
+    "name_en": "Research Points",
+    "name_zh": "研究点数"
+  },
+  "1591": {
+    "guid": 1591,
+    "name": "Mineral Resource",
+    "name_en": "Mineral Resource",
+    "name_zh": "矿产资源"
+  },
+  "1955": {
+    "guid": 1955,
+    "name": "Cultivation Area",
+    "name_en": "Cultivation Area",
+    "name_zh": "耕种区域"
+  },
+  "836": {
+    "guid": 836,
+    "name": "Bauxite ",
+    "name_en": "Bauxite",
+    "name_zh": "铝土矿"
+  },
+  "838": {
+    "guid": 838,
+    "name": "Aluminium Profiles",
+    "name_en": "Aluminium Profiles",
+    "name_zh": "铝型材"
+  },
+  "840": {
+    "guid": 840,
+    "name": "Helium",
+    "name_en": "Helium",
+    "name_zh": "氦气"
+  },
+  "1414": {
+    "guid": 1414,
+    "name": "Industrial Lubricant",
+    "name_en": "Industrial Lubricant",
+    "name_zh": "工业润滑剂"
+  },
+  "846": {
+    "guid": 846,
+    "name": "Bombs",
+    "name_en": "Bombs",
+    "name_zh": "炸弹"
+  },
+  "847": {
+    "guid": 847,
+    "name": "Sea Mines",
+    "name_en": "Sea Mines",
+    "name_zh": "水雷"
+  },
+  "848": {
+    "guid": 848,
+    "name": "Pamphlets",
+    "name_en": "Pamphlets",
+    "name_zh": "传单"
+  },
+  "849": {
+    "guid": 849,
+    "name": "Care Packages",
+    "name_en": "Care Packages",
+    "name_zh": "补给包"
+  },
+  "850": {
+    "guid": 850,
+    "name": "Water Drop",
+    "name_en": "Water Drop",
+    "name_zh": "空投用水"
+  },
+  "917": {
+    "guid": 917,
+    "name": "Water",
+    "name_en": "Water",
+    "name_zh": "水"
+  },
+  "535": {
+    "guid": 535,
+    "name": "Local Mail",
+    "name_en": "Local Mail",
+    "name_zh": "当地信件"
+  },
+  "536": {
+    "guid": 536,
+    "name": "Regional Mail",
+    "name_en": "Regional Mail",
+    "name_zh": "区域信件"
+  },
+  "2524": {
+    "guid": 2524,
+    "name": "Overseas Mail",
+    "name_en": "Overseas Mail",
+    "name_zh": "越洋信件"
+  },
+  "4267": {
+    "guid": 4267,
+    "name": "New World Reports",
+    "name_en": "New World Reports",
+    "name_zh": "新世界报告"
+  },
+  "4268": {
+    "guid": 4268,
+    "name": "Arctic Reports",
+    "name_en": "Arctic Reports",
+    "name_zh": "北极报告"
+  },
+  "120020": {
+    "guid": 120020,
+    "name": "Market",
+    "name_en": "Market",
+    "name_zh": "市场"
+  },
+  "1010349": {
+    "guid": 1010349,
+    "name": "Pub",
+    "name_en": "Pub",
+    "name_zh": "酒吧"
+  },
+  "1010350": {
+    "guid": 1010350,
+    "name": "Church",
+    "name_en": "Church",
+    "name_zh": "教堂"
+  },
+  "1010351": {
+    "guid": 1010351,
+    "name": "School",
+    "name_en": "School",
+    "name_zh": "学校"
+  },
+  "1010352": {
+    "guid": 1010352,
+    "name": "Variety Theatre",
+    "name_en": "Variety Theatre",
+    "name_zh": "综艺剧场"
+  },
+  "1010353": {
+    "guid": 1010353,
+    "name": "University",
+    "name_en": "University",
+    "name_zh": "大学"
+  },
+  "1010354": {
+    "guid": 1010354,
+    "name": "Electricity",
+    "name_en": "Electricity",
+    "name_zh": "电力"
+  },
+  "1010355": {
+    "guid": 1010355,
+    "name": "Members Club",
+    "name_en": "Members Club",
+    "name_zh": "会员俱乐部"
+  },
+  "1010356": {
+    "guid": 1010356,
+    "name": "Bank",
+    "name_en": "Bank",
+    "name_zh": "银行"
+  },
+  "120050": {
+    "guid": 120050,
+    "name": "Chapel",
+    "name_en": "Chapel",
+    "name_zh": "小礼拜堂"
+  },
+  "1010348": {
+    "guid": 1010348,
+    "name": "Boxing Arena",
+    "name_en": "Boxing Arena",
+    "name_zh": "拳击馆"
+  },
+  "112708": {
+    "guid": 112708,
+    "name": "Heat",
+    "name_en": "Heat",
+    "name_zh": "热源"
+  },
+  "112693": {
+    "guid": 112693,
+    "name": "Post Office",
+    "name_en": "Post Office",
+    "name_zh": "邮务处"
+  },
+  "114890": {
+    "guid": 114890,
+    "name": "Canteen",
+    "name_en": "Canteen",
+    "name_zh": "膳食房"
+  },
+  "269751": {
+    "guid": 269751,
+    "name": "Fuel",
+    "name_en": "Fuel",
+    "name_zh": "燃料"
+  },
+  "270042": {
+    "guid": 270042,
+    "name": "Fuel",
+    "name_en": "Fuel",
+    "name_zh": "燃料"
+  },
+  "133891": {
+    "guid": 133891,
+    "name": "Tourist Mooring",
+    "name_en": "Tourist Mooring",
+    "name_zh": "游客停泊处"
+  },
+  "132751": {
+    "guid": 132751,
+    "name": "Restaurant",
+    "name_en": "Restaurant",
+    "name_zh": "餐厅"
+  },
+  "132754": {
+    "guid": 132754,
+    "name": "Bar",
+    "name_en": "Bar",
+    "name_zh": "酒吧"
+  },
+  "132755": {
+    "guid": 132755,
+    "name": "Café",
+    "name_en": "Café",
+    "name_zh": "咖啡厅"
+  },
+  "133573": {
+    "guid": 133573,
+    "name": "Variety Theatre",
+    "name_en": "Variety Theatre",
+    "name_zh": "综艺剧场"
+  },
+  "601485": {
+    "guid": 601485,
+    "name": "Zoo",
+    "name_en": "Zoo",
+    "name_zh": "动物园"
+  },
+  "133535": {
+    "guid": 133535,
+    "name": "Museum",
+    "name_en": "Museum",
+    "name_zh": "博物馆"
+  },
+  "355": {
+    "guid": 355,
+    "name": "Botanical Garden",
+    "name_en": "Botanical Garden",
+    "name_zh": "植物园"
+  },
+  "134257": {
+    "guid": 134257,
+    "name": "Palace",
+    "name_en": "Palace",
+    "name_zh": "宫殿"
+  },
+  "132761": {
+    "guid": 132761,
+    "name": "The Iron Tower",
+    "name_en": "The Iron Tower",
+    "name_zh": "铁塔"
+  },
+  "133536": {
+    "guid": 133536,
+    "name": "World's Fair",
+    "name_en": "World's Fair",
+    "name_zh": "世界博览会"
+  },
+  "134781": {
+    "guid": 134781,
+    "name": "Docklands",
+    "name_en": "Docklands",
+    "name_zh": "港湾"
+  },
+  "137757": {
+    "guid": 137757,
+    "name": "Skyline Tower",
+    "name_en": "Skyline Tower",
+    "name_zh": "天际线高楼"
+  },
+  "135108": {
+    "guid": 135108,
+    "name": "Department Store",
+    "name_en": "Department Store",
+    "name_zh": "百货公司"
+  },
+  "135107": {
+    "guid": 135107,
+    "name": "Furniture Store",
+    "name_en": "Furniture Store",
+    "name_zh": "家具店"
+  },
+  "135109": {
+    "guid": 135109,
+    "name": "Drug Store",
+    "name_en": "Drug Store",
+    "name_zh": "药局"
+  },
+  "2038": {
+    "guid": 2038,
+    "name": "Island Charter",
+    "name_en": "Island Charter",
+    "name_zh": "岛屿承租合约"
+  },
+  "5831": {
+    "guid": 5831,
+    "name": "Samba School",
+    "name_en": "Samba School",
+    "name_zh": "森巴学校"
+  },
+  "5830": {
+    "guid": 5830,
+    "name": "Cinema",
+    "name_en": "Cinema",
+    "name_zh": "戏院"
+  },
+  "6261": {
+    "guid": 6261,
+    "name": "Automated Riot Control",
+    "name_en": "Automated Riot Control",
+    "name_zh": "自动暴动控制"
+  },
+  "6262": {
+    "guid": 6262,
+    "name": "Automated Fire Protection",
+    "name_en": "Automated Fire Protection",
+    "name_zh": "自动防火"
+  },
+  "6263": {
+    "guid": 6263,
+    "name": "Automated Healthcare",
+    "name_en": "Automated Healthcare",
+    "name_zh": "自动医保"
+  },
+  "6265": {
+    "guid": 6265,
+    "name": "Beach",
+    "name_en": "Beach",
+    "name_zh": "海滩"
+  },
+  "1010192": {
+    "guid": 1010192,
+    "name": "Grain",
+    "name_en": "Grain",
+    "name_zh": "谷物"
+  },
+  "1010193": {
+    "guid": 1010193,
+    "name": "Beef",
+    "name_en": "Beef",
+    "name_zh": "牛肉"
+  },
+  "1010194": {
+    "guid": 1010194,
+    "name": "Hops",
+    "name_en": "Hops",
+    "name_zh": "啤酒花"
+  },
+  "1010195": {
+    "guid": 1010195,
+    "name": "Potatoes",
+    "name_en": "Potatoes",
+    "name_zh": "土豆"
+  },
+  "120008": {
+    "guid": 120008,
+    "name": "Wood",
+    "name_en": "Wood",
+    "name_zh": "原木"
+  },
+  "1010197": {
+    "guid": 1010197,
+    "name": "Wool",
+    "name_en": "Wool",
+    "name_zh": "羊毛"
+  },
+  "1010199": {
+    "guid": 1010199,
+    "name": "Pigs",
+    "name_en": "Pigs",
+    "name_zh": "猪只"
+  },
+  "1010209": {
+    "guid": 1010209,
+    "name": "Furs",
+    "name_en": "Furs",
+    "name_zh": "毛皮"
+  },
+  "120014": {
+    "guid": 120014,
+    "name": "Grapes",
+    "name_en": "Grapes",
+    "name_zh": "葡萄"
+  },
+  "1010198": {
+    "guid": 1010198,
+    "name": "Red Peppers",
+    "name_en": "Red Peppers",
+    "name_zh": "红椒"
+  },
+  "1010200": {
+    "guid": 1010200,
+    "name": "Fish",
+    "name_en": "Fish",
+    "name_zh": "鱼"
+  },
+  "1010232": {
+    "guid": 1010232,
+    "name": "Saltpeter",
+    "name_en": "Saltpetre",
+    "name_zh": "硝石"
+  },
+  "1010228": {
+    "guid": 1010228,
+    "name": "Quartz Sand",
+    "name_en": "Quartz Sand",
+    "name_zh": "石英沙"
+  },
+  "1010202": {
+    "guid": 1010202,
+    "name": "Reinforced Concrete",
+    "name_en": "Reinforced Concrete",
+    "name_zh": "钢筋混凝土"
+  },
+  "1010203": {
+    "guid": 1010203,
+    "name": "Soap",
+    "name_en": "Soap",
+    "name_zh": "肥皂"
+  },
+  "1010196": {
+    "guid": 1010196,
+    "name": "Timber",
+    "name_en": "Timber",
+    "name_zh": "木材"
+  },
+  "1010205": {
+    "guid": 1010205,
+    "name": "Bricks",
+    "name_en": "Bricks",
+    "name_zh": "砖块"
+  },
+  "1010247": {
+    "guid": 1010247,
+    "name": "Fur Coats",
+    "name_en": "Fur Coats",
+    "name_zh": "皮草大衣"
+  },
+  "1010207": {
+    "guid": 1010207,
+    "name": "Windows",
+    "name_en": "Windows",
+    "name_zh": "窗户"
+  },
+  "1010208": {
+    "guid": 1010208,
+    "name": "Light Bulbs",
+    "name_en": "Light Bulbs",
+    "name_zh": "灯泡"
+  },
+  "1010210": {
+    "guid": 1010210,
+    "name": "Sails",
+    "name_en": "Sails",
+    "name_zh": "船帆"
+  },
+  "1010211": {
+    "guid": 1010211,
+    "name": "Chassis",
+    "name_en": "Chassis",
+    "name_zh": "底盘"
+  },
+  "1010201": {
+    "guid": 1010201,
+    "name": "Clay",
+    "name_en": "Clay",
+    "name_zh": "陶土"
+  },
+  "1010206": {
+    "guid": 1010206,
+    "name": "Sewing Machines",
+    "name_en": "Sewing Machines",
+    "name_zh": "缝纫机"
+  },
+  "1010213": {
+    "guid": 1010213,
+    "name": "Bread",
+    "name_en": "Bread",
+    "name_zh": "面包"
+  },
+  "1010214": {
+    "guid": 1010214,
+    "name": "Beer",
+    "name_en": "Beer",
+    "name_zh": "啤酒"
+  },
+  "1010215": {
+    "guid": 1010215,
+    "name": "Goulash",
+    "name_en": "Goulash",
+    "name_zh": "红椒炖肉"
+  },
+  "1010217": {
+    "guid": 1010217,
+    "name": "Canned Food",
+    "name_en": "Canned Food",
+    "name_zh": "罐头食物"
+  },
+  "1010216": {
+    "guid": 1010216,
+    "name": "Schnapps",
+    "name_en": "Schnapps",
+    "name_zh": "烈酒"
+  },
+  "1010238": {
+    "guid": 1010238,
+    "name": "Sausages",
+    "name_en": "Sausages",
+    "name_zh": "香肠"
+  },
+  "120016": {
+    "guid": 120016,
+    "name": "Champagne",
+    "name_en": "Champagne",
+    "name_zh": "香槟"
+  },
+  "1010218": {
+    "guid": 1010218,
+    "name": "Steel Beams",
+    "name_en": "Steel Beams",
+    "name_zh": "钢梁"
+  },
+  "1010219": {
+    "guid": 1010219,
+    "name": "Steel",
+    "name_en": "Steel",
+    "name_zh": "钢铁"
+  },
+  "1010221": {
+    "guid": 1010221,
+    "name": "Weapons",
+    "name_en": "Weapons",
+    "name_zh": "武器"
+  },
+  "1010222": {
+    "guid": 1010222,
+    "name": "Dynamite",
+    "name_en": "Dynamite",
+    "name_zh": "炸药"
+  },
+  "1010223": {
+    "guid": 1010223,
+    "name": "Advanced Weapons",
+    "name_en": "Advanced Weapons",
+    "name_zh": "先进武器"
+  },
+  "1010224": {
+    "guid": 1010224,
+    "name": "Steam Motors",
+    "name_en": "Steam Motors",
+    "name_zh": "蒸汽机"
+  },
+  "1010225": {
+    "guid": 1010225,
+    "name": "Steam Carriages",
+    "name_en": "Steam Carriages",
+    "name_zh": "蒸汽车"
+  },
+  "1010204": {
+    "guid": 1010204,
+    "name": "Brass",
+    "name_en": "Brass",
+    "name_zh": "黄铜"
+  },
+  "1010226": {
+    "guid": 1010226,
+    "name": "Coal",
+    "name_en": "Coal",
+    "name_zh": "煤"
+  },
+  "1010227": {
+    "guid": 1010227,
+    "name": "Iron",
+    "name_en": "Iron",
+    "name_zh": "铁"
+  },
+  "1010229": {
+    "guid": 1010229,
+    "name": "Zinc",
+    "name_en": "Zinc",
+    "name_zh": "锌"
+  },
+  "1010230": {
+    "guid": 1010230,
+    "name": "Copper",
+    "name_en": "Copper",
+    "name_zh": "铜"
+  },
+  "1010231": {
+    "guid": 1010231,
+    "name": "Cement",
+    "name_en": "Cement",
+    "name_zh": "水泥"
+  },
+  "1010233": {
+    "guid": 1010233,
+    "name": "Gold Ore",
+    "name_en": "Gold Ore",
+    "name_zh": "金矿石"
+  },
+  "1010234": {
+    "guid": 1010234,
+    "name": "Tallow",
+    "name_en": "Tallow",
+    "name_zh": "动物性油脂"
+  },
+  "1010235": {
+    "guid": 1010235,
+    "name": "Flour",
+    "name_en": "Flour",
+    "name_zh": "小麦粉"
+  },
+  "1010236": {
+    "guid": 1010236,
+    "name": "Malt",
+    "name_en": "Malt",
+    "name_zh": "麦芽"
+  },
+  "1010237": {
+    "guid": 1010237,
+    "name": "Work Clothes",
+    "name_en": "Work Clothes",
+    "name_zh": "工作服"
+  },
+  "1010241": {
+    "guid": 1010241,
+    "name": "Glass",
+    "name_en": "Glass",
+    "name_zh": "玻璃"
+  },
+  "1010242": {
+    "guid": 1010242,
+    "name": "Wood Veneers",
+    "name_en": "Wood Veneers",
+    "name_zh": "薄木片"
+  },
+  "1010243": {
+    "guid": 1010243,
+    "name": "Filaments",
+    "name_en": "Filaments",
+    "name_zh": "灯丝"
+  },
+  "1010245": {
+    "guid": 1010245,
+    "name": "Penny Farthings",
+    "name_en": "Penny Farthings",
+    "name_zh": "大小轮自行车"
+  },
+  "1010246": {
+    "guid": 1010246,
+    "name": "Pocket Watches",
+    "name_en": "Pocket Watches",
+    "name_zh": "怀表"
+  },
+  "120030": {
+    "guid": 120030,
+    "name": "Spectacles",
+    "name_en": "Spectacles",
+    "name_zh": "眼镜"
+  },
+  "1010248": {
+    "guid": 1010248,
+    "name": "Gramophones",
+    "name_en": "Gramophones",
+    "name_zh": "留声机"
+  },
+  "1010249": {
+    "guid": 1010249,
+    "name": "Gold",
+    "name_en": "Gold",
+    "name_zh": "金"
+  },
+  "1010250": {
+    "guid": 1010250,
+    "name": "Jewelry",
+    "name_en": "Jewellery",
+    "name_zh": "珠宝"
+  },
+  "1010251": {
+    "guid": 1010251,
+    "name": "Sugar Cane",
+    "name_en": "Sugar Cane",
+    "name_zh": "甘蔗"
+  },
+  "1010252": {
+    "guid": 1010252,
+    "name": "Tobacco",
+    "name_en": "Tobacco",
+    "name_zh": "烟草"
+  },
+  "1010253": {
+    "guid": 1010253,
+    "name": "Cotton",
+    "name_en": "Cotton",
+    "name_zh": "棉花"
+  },
+  "1010254": {
+    "guid": 1010254,
+    "name": "Cocoa",
+    "name_en": "Cocoa",
+    "name_zh": "可可"
+  },
+  "1010255": {
+    "guid": 1010255,
+    "name": "Caoutchouc",
+    "name_en": "Caoutchouc",
+    "name_zh": "橡胶"
+  },
+  "120031": {
+    "guid": 120031,
+    "name": "Coffee Beans",
+    "name_en": "Coffee Beans",
+    "name_zh": "咖啡豆"
+  },
+  "120034": {
+    "guid": 120034,
+    "name": "Corn",
+    "name_en": "Corn",
+    "name_zh": "玉米"
+  },
+  "120036": {
+    "guid": 120036,
+    "name": "Alpaca Wool",
+    "name_en": "Alpaca Wool",
+    "name_zh": "羊驼毛"
+  },
+  "120041": {
+    "guid": 120041,
+    "name": "Plantains",
+    "name_en": "Plantains",
+    "name_zh": "大蕉"
+  },
+  "1010256": {
+    "guid": 1010256,
+    "name": "Pearls",
+    "name_en": "Pearls",
+    "name_zh": "珍珠"
+  },
+  "120042": {
+    "guid": 120042,
+    "name": "Fish Oil",
+    "name_en": "Fish Oil",
+    "name_zh": "鱼油"
+  },
+  "120043": {
+    "guid": 120043,
+    "name": "Ponchos",
+    "name_en": "Ponchos",
+    "name_zh": "斗篷"
+  },
+  "120044": {
+    "guid": 120044,
+    "name": "Felt",
+    "name_en": "Felt",
+    "name_zh": "毛毡"
+  },
+  "120037": {
+    "guid": 120037,
+    "name": "Bombins",
+    "name_en": "Bombins",
+    "name_zh": "圆顶硬礼帽"
+  },
+  "1010257": {
+    "guid": 1010257,
+    "name": "Rum",
+    "name_en": "Rum",
+    "name_zh": "朗姆酒"
+  },
+  "1010258": {
+    "guid": 1010258,
+    "name": "Chocolate",
+    "name_en": "Chocolate",
+    "name_zh": "巧克力"
+  },
+  "120032": {
+    "guid": 120032,
+    "name": "Coffee",
+    "name_en": "Coffee",
+    "name_zh": "咖啡"
+  },
+  "120033": {
+    "guid": 120033,
+    "name": "Fried Plantains",
+    "name_en": "Fried Plantains",
+    "name_zh": "炸大蕉饼"
+  },
+  "120035": {
+    "guid": 120035,
+    "name": "Tortillas",
+    "name_en": "Tortillas",
+    "name_zh": "玉米饼"
+  },
+  "1010239": {
+    "guid": 1010239,
+    "name": "Sugar",
+    "name_en": "Sugar",
+    "name_zh": "糖"
+  },
+  "1010240": {
+    "guid": 1010240,
+    "name": "Cotton Fabric",
+    "name_en": "Cotton Fabric",
+    "name_zh": "棉织物"
+  },
+  "1010259": {
+    "guid": 1010259,
+    "name": "Cigars",
+    "name_en": "Cigars",
+    "name_zh": "雪茄"
+  },
+  "112694": {
+    "guid": 112694,
+    "name": "Caribou Meat",
+    "name_en": "Caribou Meat",
+    "name_zh": "驯鹿肉"
+  },
+  "112697": {
+    "guid": 112697,
+    "name": "Goose Feathers",
+    "name_en": "Goose Feathers",
+    "name_zh": "鹅羽毛"
+  },
+  "112695": {
+    "guid": 112695,
+    "name": "Bear Fur",
+    "name_en": "Bear Fur",
+    "name_zh": "熊毛皮"
+  },
+  "112698": {
+    "guid": 112698,
+    "name": "Huskies",
+    "name_en": "Huskies",
+    "name_zh": "哈士奇"
+  },
+  "112699": {
+    "guid": 112699,
+    "name": "Whale Oil",
+    "name_en": "Whale Oil",
+    "name_zh": "鲸油"
+  },
+  "112696": {
+    "guid": 112696,
+    "name": "Seal Skin",
+    "name_en": "Seal Skin",
+    "name_zh": "海豹皮"
+  },
+  "112705": {
+    "guid": 112705,
+    "name": "Pemmican",
+    "name_en": "Pemmican",
+    "name_zh": "干肉饼"
+  },
+  "112702": {
+    "guid": 112702,
+    "name": "Oil Lamps",
+    "name_en": "Oil Lamps",
+    "name_zh": "油灯"
+  },
+  "112701": {
+    "guid": 112701,
+    "name": "Sleeping Bags",
+    "name_en": "Sleeping Bags",
+    "name_zh": "睡袋"
+  },
+  "112700": {
+    "guid": 112700,
+    "name": "Parkas",
+    "name_en": "Parkas",
+    "name_zh": "连帽大衣"
+  },
+  "112704": {
+    "guid": 112704,
+    "name": "Sleds",
+    "name_en": "Sleds",
+    "name_zh": "雪橇"
+  },
+  "112703": {
+    "guid": 112703,
+    "name": "Husky Sleds",
+    "name_en": "Husky Sleds",
+    "name_zh": "哈士奇雪橇"
+  },
+  "112706": {
+    "guid": 112706,
+    "name": "Arctic Gas",
+    "name_en": "Arctic Gas",
+    "name_zh": "北极天然气"
+  },
+  "115980": {
+    "guid": 115980,
+    "name": "Lost Expedition Scrap",
+    "name_en": "Lost Expedition Scrap",
+    "name_zh": "失踪远征队废弃物"
+  },
+  "114355": {
+    "guid": 114355,
+    "name": "Marketplace",
+    "name_en": "Marketplace",
+    "name_zh": "市场"
+  },
+  "114361": {
+    "guid": 114361,
+    "name": "Musicians' Court",
+    "name_en": "Musicians' Court",
+    "name_zh": "音乐家广场"
+  },
+  "114362": {
+    "guid": 114362,
+    "name": "Monastery",
+    "name_en": "Monastery",
+    "name_zh": "修道院"
+  },
+  "114425": {
+    "guid": 114425,
+    "name": "Radio Tower",
+    "name_en": "Radio Tower",
+    "name_zh": "无线电塔"
+  },
+  "24821": {
+    "guid": 24821,
+    "name": "Coke",
+    "name_en": "Coke",
+    "name_zh": "焦炭"
+  },
+  "24824": {
+    "guid": 24824,
+    "name": "Chewing Gum",
+    "name_en": "Chewing Gum",
+    "name_zh": "口香糖"
+  },
+  "24837": {
+    "guid": 24837,
+    "name": "Fuel",
+    "name_en": "Fuel",
+    "name_zh": "燃料"
+  },
+  "24846": {
+    "guid": 24846,
+    "name": "Silver Amalgam",
+    "name_en": "Silver Amalgam",
+    "name_zh": "银汞"
+  },
+  "24850": {
+    "guid": 24850,
+    "name": "Silver Bars",
+    "name_en": "Silver Bars",
+    "name_zh": "银条"
+  },
+  "24851": {
+    "guid": 24851,
+    "name": "Silver Coins",
+    "name_en": "Silver Coins",
+    "name_zh": "银币"
+  },
+  "24852": {
+    "guid": 24852,
+    "name": "Cyanide",
+    "name_en": "Cyanide",
+    "name_zh": "氰化物"
+  },
+  "24863": {
+    "guid": 24863,
+    "name": "Industrial lubricant ",
+    "name_en": "Â§--24863--Â§",
+    "name_zh": "Industrial lubricant "
+  },
+  "25073": {
+    "guid": 25073,
+    "name": "Waste Water",
+    "name_en": "Waste Water",
+    "name_zh": "废水"
+  },
+  "114356": {
+    "guid": 114356,
+    "name": "Wanza Timber",
+    "name_en": "Wanza Timber",
+    "name_zh": "万扎木材"
+  },
+  "114364": {
+    "guid": 114364,
+    "name": "Hibiscus Petals",
+    "name_en": "Hibiscus Petals",
+    "name_zh": "木槿花瓣"
+  },
+  "114365": {
+    "guid": 114365,
+    "name": "Linseed",
+    "name_en": "Linseed",
+    "name_zh": "亚麻"
+  },
+  "114367": {
+    "guid": 114367,
+    "name": "Teff",
+    "name_en": "Teff",
+    "name_zh": "苔麸"
+  },
+  "114368": {
+    "guid": 114368,
+    "name": "Indigo Dye",
+    "name_en": "Indigo Dye",
+    "name_zh": "木蓝染料"
+  },
+  "114369": {
+    "guid": 114369,
+    "name": "Spices",
+    "name_en": "Spices",
+    "name_zh": "香料"
+  },
+  "114370": {
+    "guid": 114370,
+    "name": "Beeswax",
+    "name_en": "Beeswax",
+    "name_zh": "蜂蜡"
+  },
+  "114357": {
+    "guid": 114357,
+    "name": "Sanga Cow",
+    "name_en": "Sanga Cow",
+    "name_zh": "桑加牛"
+  },
+  "114371": {
+    "guid": 114371,
+    "name": "Goat Milk",
+    "name_en": "Goat Milk",
+    "name_zh": "山羊奶"
+  },
+  "114358": {
+    "guid": 114358,
+    "name": "Salt",
+    "name_en": "Salt",
+    "name_zh": "盐"
+  },
+  "117702": {
+    "guid": 117702,
+    "name": "Paper",
+    "name_en": "Paper",
+    "name_zh": "纸"
+  },
+  "118728": {
+    "guid": 118728,
+    "name": "Lobster",
+    "name_en": "Lobster",
+    "name_zh": "龙虾"
+  },
+  "114391": {
+    "guid": 114391,
+    "name": "Linen",
+    "name_en": "Linen",
+    "name_zh": "亚麻布"
+  },
+  "114408": {
+    "guid": 114408,
+    "name": "Spiced Flour",
+    "name_en": "Spiced Flour",
+    "name_zh": "香料粉"
+  },
+  "117701": {
+    "guid": 117701,
+    "name": "Ornate Candles",
+    "name_en": "Ornate Candles",
+    "name_zh": "华丽蜡烛"
+  },
+  "114429": {
+    "guid": 114429,
+    "name": "Ammunition",
+    "name_en": "Â§--114429--Â§",
+    "name_zh": "Ammunition"
+  },
+  "114433": {
+    "guid": 114433,
+    "name": "Essential Oil",
+    "name_en": "Essential Oil",
+    "name_zh": "精油"
+  },
+  "114427": {
+    "guid": 114427,
+    "name": "Decorative Cloth",
+    "name_en": "Decorative Cloth",
+    "name_zh": "装饰布料"
+  },
+  "114359": {
+    "guid": 114359,
+    "name": "Dried Meat",
+    "name_en": "Dried Meat",
+    "name_zh": "肉干"
+  },
+  "114401": {
+    "guid": 114401,
+    "name": "Finery",
+    "name_en": "Finery",
+    "name_zh": "华丽服饰"
+  },
+  "114390": {
+    "guid": 114390,
+    "name": "Hibiscus Tea",
+    "name_en": "Hibiscus Tea",
+    "name_zh": "木槿茶"
+  },
+  "114402": {
+    "guid": 114402,
+    "name": "Mud Bricks",
+    "name_en": "Mud Bricks",
+    "name_zh": "泥砖"
+  },
+  "118724": {
+    "guid": 118724,
+    "name": "Ceramics",
+    "name_en": "Ceramics",
+    "name_zh": "陶瓷"
+  },
+  "114404": {
+    "guid": 114404,
+    "name": "Tapestries",
+    "name_en": "Tapestries",
+    "name_zh": "壁毯"
+  },
+  "114410": {
+    "guid": 114410,
+    "name": "Seafood Stew",
+    "name_en": "Seafood Stew",
+    "name_zh": "海鲜炖汤"
+  },
+  "114414": {
+    "guid": 114414,
+    "name": "Clay Pipe",
+    "name_en": "Clay Pipes",
+    "name_zh": "陶制烟斗"
+  },
+  "117698": {
+    "guid": 117698,
+    "name": "Illuminated Script",
+    "name_en": "Illuminated Script",
+    "name_zh": "泥金装饰手抄本"
+  },
+  "117699": {
+    "guid": 117699,
+    "name": "Lanterns",
+    "name_en": "Lanterns",
+    "name_zh": "提灯"
+  },
+  "114428": {
+    "guid": 114428,
+    "name": "Leather Boots",
+    "name_en": "Leather Boots",
+    "name_zh": "皮靴"
+  },
+  "114430": {
+    "guid": 114430,
+    "name": "Tailored Suits",
+    "name_en": "Tailored Suits",
+    "name_zh": "订制套装"
+  },
+  "114431": {
+    "guid": 114431,
+    "name": "Telephones",
+    "name_en": "Telephones",
+    "name_zh": "电话"
+  },
+  "133183": {
+    "guid": 133183,
+    "name": "Jam",
+    "name_en": "Jam",
+    "name_zh": "果酱"
+  },
+  "133181": {
+    "guid": 133181,
+    "name": "Shampoo",
+    "name_en": "Shampoo",
+    "name_zh": "洗发水"
+  },
+  "133185": {
+    "guid": 133185,
+    "name": "Lemonade",
+    "name_en": "Lemonade",
+    "name_zh": "柠檬水"
+  },
+  "133532": {
+    "guid": 133532,
+    "name": "Souvenirs",
+    "name_en": "Souvenirs",
+    "name_zh": "纪念品"
+  },
+  "133093": {
+    "guid": 133093,
+    "name": "Cinnamon",
+    "name_en": "Cinnamon",
+    "name_zh": "肉桂"
+  },
+  "133095": {
+    "guid": 133095,
+    "name": "Coconut Oil",
+    "name_en": "Coconut Oil",
+    "name_zh": "椰子油"
+  },
+  "133097": {
+    "guid": 133097,
+    "name": "Citrus",
+    "name_en": "Citrus",
+    "name_zh": "柑橘水果"
+  },
+  "134616": {
+    "guid": 134616,
+    "name": "Camphor Wax",
+    "name_en": "Camphor Wax",
+    "name_zh": "樟脑油"
+  },
+  "134623": {
+    "guid": 134623,
+    "name": "Elevators",
+    "name_en": "Elevator",
+    "name_zh": "电梯"
+  },
+  "135229": {
+    "guid": 135229,
+    "name": "Biscuits",
+    "name_en": "Biscuits",
+    "name_zh": "饼干"
+  },
+  "135230": {
+    "guid": 135230,
+    "name": "Typewriters",
+    "name_en": "Typewriter",
+    "name_zh": "打字机"
+  },
+  "135086": {
+    "guid": 135086,
+    "name": "Resin",
+    "name_en": "Resin",
+    "name_zh": "树脂"
+  },
+  "135087": {
+    "guid": 135087,
+    "name": "Cherry Wood",
+    "name_en": "Cherry Wood",
+    "name_zh": "樱桃原木"
+  },
+  "135129": {
+    "guid": 135129,
+    "name": "Lacquer",
+    "name_en": "Lacquer",
+    "name_zh": "亮面漆"
+  },
+  "135234": {
+    "guid": 135234,
+    "name": "Cognac",
+    "name_en": "Cognac",
+    "name_zh": "干邑白兰地"
+  },
+  "135233": {
+    "guid": 135233,
+    "name": "Violins",
+    "name_en": "Violins",
+    "name_zh": "小提琴"
+  },
+  "135232": {
+    "guid": 135232,
+    "name": "Billiard Tables",
+    "name_en": "Billiard Tables",
+    "name_zh": "撞球桌"
+  },
+  "135231": {
+    "guid": 135231,
+    "name": "Toys",
+    "name_en": "Toys",
+    "name_zh": "玩具"
+  },
+  "135186": {
+    "guid": 135186,
+    "name": "Chewing Gum",
+    "name_en": "Chewing Gum",
+    "name_zh": "口香糖"
+  },
+  "135130": {
+    "guid": 135130,
+    "name": "Ethanol",
+    "name_en": "Ethanol",
+    "name_zh": "乙醇"
+  },
+  "135150": {
+    "guid": 135150,
+    "name": "Celluloid",
+    "name_en": "Celluloid",
+    "name_zh": "赛璐珞"
+  },
+  "135816": {
+    "guid": 135816,
+    "name": "Toaster Supply",
+    "name_en": "Toaster Supply",
+    "name_zh": "烤面包机供给"
+  },
+  "135876": {
+    "guid": 135876,
+    "name": "Crockery Supply",
+    "name_en": "Crockery Supply",
+    "name_zh": "陶器供给"
+  },
+  "135877": {
+    "guid": 135877,
+    "name": "Vaccum Cleaner Supply",
+    "name_en": "Vacuum Cleaner Supply",
+    "name_zh": "吸尘器供给"
+  },
+  "135878": {
+    "guid": 135878,
+    "name": "Refrigerator Supply",
+    "name_en": "Refrigerator Supply",
+    "name_zh": "冰箱供给"
+  },
+  "135879": {
+    "guid": 135879,
+    "name": "Briefcase Supply",
+    "name_en": "Briefcase Supply",
+    "name_zh": "公事包供给"
+  },
+  "135880": {
+    "guid": 135880,
+    "name": "Banker's Lamp Supply",
+    "name_en": "Banker's Lamp Supply",
+    "name_zh": "银行家台灯供给"
+  },
+  "135881": {
+    "guid": 135881,
+    "name": "Vanity Screen Supply",
+    "name_en": "Vanity Screen Supply",
+    "name_zh": "浴室屏风供给"
+  },
+  "135882": {
+    "guid": 135882,
+    "name": "Writing Desk Supply",
+    "name_en": "Writing Desk Supply",
+    "name_zh": "写字桌供给"
+  },
+  "135883": {
+    "guid": 135883,
+    "name": "Four-Poster Bed Supply",
+    "name_en": "Four-Poster Bed Supply",
+    "name_zh": "四帷柱床供给"
+  },
+  "135884": {
+    "guid": 135884,
+    "name": "Lounge Seating Supply",
+    "name_en": "Lounge Seating Supply",
+    "name_zh": "休闲椅供给"
+  },
+  "135885": {
+    "guid": 135885,
+    "name": "Toothpaste Supply",
+    "name_en": "Toothpaste Supply",
+    "name_zh": "牙膏供给"
+  },
+  "135886": {
+    "guid": 135886,
+    "name": "Detergent Supply",
+    "name_en": "Detergent Supply",
+    "name_zh": "洗涤剂供给"
+  },
+  "135887": {
+    "guid": 135887,
+    "name": "Lipstick Supply",
+    "name_en": "Lipstick Supply",
+    "name_zh": "口红供给"
+  },
+  "135888": {
+    "guid": 135888,
+    "name": "Face Cream Supply",
+    "name_en": "Face Cream Supply",
+    "name_zh": "面霜供给"
+  },
+  "135889": {
+    "guid": 135889,
+    "name": "Pomade Supply",
+    "name_en": "Pomade Supply",
+    "name_zh": "发油供给"
+  },
+  "5383": {
+    "guid": 5383,
+    "name": "Herbs",
+    "name_en": "Herbs",
+    "name_zh": "药草"
+  },
+  "5384": {
+    "guid": 5384,
+    "name": "Nandu Leather",
+    "name_en": "Nandu Leather",
+    "name_zh": "美洲鸵皮革"
+  },
+  "5401": {
+    "guid": 5401,
+    "name": "Nandu Feathers",
+    "name_en": "Nandu Feathers",
+    "name_zh": "美洲鸵羽毛"
+  },
+  "5385": {
+    "guid": 5385,
+    "name": "Milk",
+    "name_en": "Milk",
+    "name_zh": "牛奶"
+  },
+  "5386": {
+    "guid": 5386,
+    "name": "Orchid",
+    "name_en": "Orchid",
+    "name_zh": "兰花"
+  },
+  "5380": {
+    "guid": 5380,
+    "name": "Calamari",
+    "name_en": "Calamari",
+    "name_zh": "鱿鱼"
+  },
+  "5387": {
+    "guid": 5387,
+    "name": "Ice Cube",
+    "name_en": "Ice Cube",
+    "name_zh": "Ice Cube"
+  },
+  "5393": {
+    "guid": 5393,
+    "name": "Fire Extinguishers",
+    "name_en": "Fire Extinguishers",
+    "name_zh": "灭火器"
+  },
+  "5394": {
+    "guid": 5394,
+    "name": "Police Equipment",
+    "name_en": "Police Equipment",
+    "name_zh": "警察装备"
+  },
+  "5395": {
+    "guid": 5395,
+    "name": "Fans",
+    "name_en": "Fans",
+    "name_zh": "电扇"
+  },
+  "5397": {
+    "guid": 5397,
+    "name": "Medicine",
+    "name_en": "Medicine",
+    "name_zh": "药物"
+  },
+  "6280": {
+    "guid": 6280,
+    "name": "Electric Cables",
+    "name_en": "Electric Cables",
+    "name_zh": "电缆"
+  },
+  "5381": {
+    "guid": 5381,
+    "name": "Jalea",
+    "name_en": "Jalea",
+    "name_zh": "炸海鲜"
+  },
+  "5382": {
+    "guid": 5382,
+    "name": "Ice Cream",
+    "name_en": "Ice Cream",
+    "name_zh": "冰激凌"
+  },
+  "6600": {
+    "guid": 6600,
+    "name": "Mezcal",
+    "name_en": "Mezcal",
+    "name_zh": "龙舌兰"
+  },
+  "5803": {
+    "guid": 5803,
+    "name": "Soccer Balls",
+    "name_en": "Soccer Balls",
+    "name_zh": "足球"
+  },
+  "5389": {
+    "guid": 5389,
+    "name": "Costumes",
+    "name_en": "Costumes",
+    "name_zh": "服装"
+  },
+  "5388": {
+    "guid": 5388,
+    "name": "Perfumes",
+    "name_en": "Perfumes",
+    "name_zh": "香水"
+  },
+  "5400": {
+    "guid": 5400,
+    "name": "Pigments",
+    "name_en": "Pigments",
+    "name_zh": "颜料"
+  },
+  "5390": {
+    "guid": 5390,
+    "name": "Motor",
+    "name_en": "Motor",
+    "name_zh": "马达"
+  },
+  "5391": {
+    "guid": 5391,
+    "name": "Scooter",
+    "name_en": "Scooter",
+    "name_zh": "摩托车"
+  },
+  "5392": {
+    "guid": 5392,
+    "name": "Film Reel",
+    "name_en": "Film Reel",
+    "name_zh": "底片卷"
+  },
+  "5399": {
+    "guid": 5399,
+    "name": "Ammonia",
+    "name_en": "Ammonia",
+    "name_zh": "氨"
+  },
+  "5398": {
+    "guid": 5398,
+    "name": "Minerals",
+    "name_en": "Minerals",
+    "name_zh": "矿物"
+  },
+  "6360": {
+    "guid": 6360,
+    "name": "Silver Ore",
+    "name_en": "Silver Ore",
+    "name_zh": "银矿石"
+  }
+}

@@ -1,0 +1,1026 @@
+{
+  "name": "Anno 1800 Optimal Residential: Town Hall (R=20) + Post Box (R=12) + Single-Side Power",
+  "metadata": {
+    "solver_status": "FEASIBLE",
+    "residences": 42,
+    "best_objective_bound": 47.998,
+    "solve_time_sec": 20.06,
+    "post_type": "post_box",
+    "max_power_distance_constraint": 40
+  },
+  "valid": true,
+  "metrics": {
+    "building_count": 44,
+    "counts_by_kind": {
+      "post_box": 1,
+      "residence": 42,
+      "town_hall": 1
+    },
+    "road_tiles": 97,
+    "building_tiles": 395,
+    "residence_tiles": 378,
+    "used_tiles": 492,
+    "bounding_box": {
+      "width": 27,
+      "height": 26,
+      "area": 702
+    },
+    "space_efficiency_used_over_bbox": 0.7009,
+    "residence_tile_ratio_over_used": 0.7683,
+    "max_building_power_road_distance": 34,
+    "max_road_power_distance": 34,
+    "coverage": {
+      "town_hall": {
+        "covered": 42,
+        "total": 42,
+        "max_center_distance": 13.73
+      },
+      "post_box": {
+        "covered": 42,
+        "total": 42,
+        "max_center_distance": 12.0
+      }
+    }
+  },
+  "issues": [],
+  "production_summary": {
+    "factory_counts": {},
+    "inputs_per_min": {},
+    "outputs_per_min": {},
+    "net_per_min": {},
+    "maintenance_and_workforce": {}
+  },
+  "power_entries": [
+    {
+      "x": -10,
+      "y": 2,
+      "road_type": "paved",
+      "max_range": 71,
+      "lead_in_used": 0
+    }
+  ],
+  "buildings": [
+    {
+      "id": "TH_1",
+      "kind": "town_hall",
+      "guid": 100415,
+      "identifier": "Town hall",
+      "label": "Town Hall",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "influence_radius": 20.0,
+      "power_road_distance": 12
+    },
+    {
+      "id": "PB_1",
+      "kind": "post_box",
+      "guid": 538,
+      "identifier": "Post box",
+      "label": "Post Box",
+      "x": 4,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "influence_radius": 12.0,
+      "power_road_distance": 18
+    },
+    {
+      "id": "R_001",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R1",
+      "x": -9,
+      "y": 0,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 0
+    },
+    {
+      "id": "R_002",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R2",
+      "x": -8,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 4
+    },
+    {
+      "id": "R_003",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R3",
+      "x": -8,
+      "y": 4,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 3
+    },
+    {
+      "id": "R_004",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R4",
+      "x": -6,
+      "y": -7,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 10
+    },
+    {
+      "id": "R_005",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R5",
+      "x": -6,
+      "y": 0,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 5
+    },
+    {
+      "id": "R_006",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R6",
+      "x": -5,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 11
+    },
+    {
+      "id": "R_007",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R7",
+      "x": -5,
+      "y": 5,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 8
+    },
+    {
+      "id": "R_008",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R8",
+      "x": -5,
+      "y": 8,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 12
+    },
+    {
+      "id": "R_009",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R9",
+      "x": -3,
+      "y": -10,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_010",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R10",
+      "x": -3,
+      "y": -7,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 13
+    },
+    {
+      "id": "R_011",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R11",
+      "x": -3,
+      "y": 1,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 7
+    },
+    {
+      "id": "R_012",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R12",
+      "x": -2,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 14
+    },
+    {
+      "id": "R_013",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R13",
+      "x": -2,
+      "y": 5,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 10
+    },
+    {
+      "id": "R_014",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R14",
+      "x": -2,
+      "y": 8,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 17
+    },
+    {
+      "id": "R_015",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R15",
+      "x": -1,
+      "y": 11,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 17
+    },
+    {
+      "id": "R_016",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R16",
+      "x": 0,
+      "y": -11,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_017",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R17",
+      "x": 1,
+      "y": -7,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 17
+    },
+    {
+      "id": "R_018",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R18",
+      "x": 1,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 17
+    },
+    {
+      "id": "R_019",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R19",
+      "x": 1,
+      "y": 5,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 13
+    },
+    {
+      "id": "R_020",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R20",
+      "x": 1,
+      "y": 8,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_021",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R21",
+      "x": 3,
+      "y": -10,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 22
+    },
+    {
+      "id": "R_022",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R22",
+      "x": 3,
+      "y": 12,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 23
+    },
+    {
+      "id": "R_023",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R23",
+      "x": 4,
+      "y": -7,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_024",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R24",
+      "x": 4,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_025",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R25",
+      "x": 5,
+      "y": 1,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 17
+    },
+    {
+      "id": "R_026",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R26",
+      "x": 5,
+      "y": 5,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 17
+    },
+    {
+      "id": "R_027",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R27",
+      "x": 5,
+      "y": 8,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_028",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R28",
+      "x": 6,
+      "y": -10,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 26
+    },
+    {
+      "id": "R_029",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R29",
+      "x": 6,
+      "y": 11,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 24
+    },
+    {
+      "id": "R_030",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R30",
+      "x": 7,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 23
+    },
+    {
+      "id": "R_031",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R31",
+      "x": 8,
+      "y": -6,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 23
+    },
+    {
+      "id": "R_032",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R32",
+      "x": 8,
+      "y": 1,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 20
+    },
+    {
+      "id": "R_033",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R33",
+      "x": 8,
+      "y": 8,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 23
+    },
+    {
+      "id": "R_034",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R34",
+      "x": 9,
+      "y": -10,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 28
+    },
+    {
+      "id": "R_035",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R35",
+      "x": 9,
+      "y": 5,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 21
+    },
+    {
+      "id": "R_036",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R36",
+      "x": 10,
+      "y": -3,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 33
+    },
+    {
+      "id": "R_037",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R37",
+      "x": 11,
+      "y": 1,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 23
+    },
+    {
+      "id": "R_038",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R38",
+      "x": 11,
+      "y": 8,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 27
+    },
+    {
+      "id": "R_039",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R39",
+      "x": 12,
+      "y": -7,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 30
+    },
+    {
+      "id": "R_040",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R40",
+      "x": 13,
+      "y": -4,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 34
+    },
+    {
+      "id": "R_041",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R41",
+      "x": 13,
+      "y": 5,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 25
+    },
+    {
+      "id": "R_042",
+      "kind": "residence",
+      "guid": 1010347,
+      "identifier": "Residence_tier05",
+      "label": "R42",
+      "x": 14,
+      "y": 2,
+      "width": 3,
+      "height": 3,
+      "influence_radius": 0.0,
+      "power_road_distance": 25
+    }
+  ],
+  "roads": [
+    [
+      -10,
+      -1
+    ],
+    [
+      -10,
+      0
+    ],
+    [
+      -10,
+      1
+    ],
+    [
+      -10,
+      2
+    ],
+    [
+      -10,
+      3
+    ],
+    [
+      -9,
+      -4
+    ],
+    [
+      -9,
+      -3
+    ],
+    [
+      -9,
+      -2
+    ],
+    [
+      -9,
+      -1
+    ],
+    [
+      -9,
+      3
+    ],
+    [
+      -9,
+      4
+    ],
+    [
+      -9,
+      5
+    ],
+    [
+      -9,
+      6
+    ],
+    [
+      -9,
+      7
+    ],
+    [
+      -8,
+      -4
+    ],
+    [
+      -8,
+      3
+    ],
+    [
+      -8,
+      7
+    ],
+    [
+      -8,
+      8
+    ],
+    [
+      -7,
+      -4
+    ],
+    [
+      -7,
+      3
+    ],
+    [
+      -7,
+      8
+    ],
+    [
+      -7,
+      9
+    ],
+    [
+      -7,
+      10
+    ],
+    [
+      -6,
+      -4
+    ],
+    [
+      -6,
+      3
+    ],
+    [
+      -6,
+      10
+    ],
+    [
+      -6,
+      11
+    ],
+    [
+      -5,
+      -4
+    ],
+    [
+      -5,
+      3
+    ],
+    [
+      -5,
+      11
+    ],
+    [
+      -4,
+      -4
+    ],
+    [
+      -4,
+      3
+    ],
+    [
+      -4,
+      4
+    ],
+    [
+      -4,
+      11
+    ],
+    [
+      -3,
+      -4
+    ],
+    [
+      -3,
+      4
+    ],
+    [
+      -3,
+      11
+    ],
+    [
+      -2,
+      -4
+    ],
+    [
+      -2,
+      4
+    ],
+    [
+      -2,
+      11
+    ],
+    [
+      -1,
+      -4
+    ],
+    [
+      -1,
+      4
+    ],
+    [
+      0,
+      -8
+    ],
+    [
+      0,
+      -7
+    ],
+    [
+      0,
+      -6
+    ],
+    [
+      0,
+      -5
+    ],
+    [
+      0,
+      -4
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      -8
+    ],
+    [
+      1,
+      -4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      -8
+    ],
+    [
+      2,
+      -4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      -4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      -4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      -4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      -4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      7,
+      -7
+    ],
+    [
+      7,
+      -6
+    ],
+    [
+      7,
+      -5
+    ],
+    [
+      7,
+      -4
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      8,
+      -7
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      -7
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      10,
+      -7
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      11,
+      -7
+    ],
+    [
+      11,
+      -6
+    ],
+    [
+      11,
+      -5
+    ],
+    [
+      11,
+      -4
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      12,
+      -4
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      4
+    ]
+  ]
+}

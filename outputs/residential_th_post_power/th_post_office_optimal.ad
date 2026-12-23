@@ -1,0 +1,6541 @@
+{
+  "FileVersion": 4,
+  "LayoutVersion": "1.0.0.0",
+  "Modified": "2026-12-23T00:00:00Z",
+  "Objects": [
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "0,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "0,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "0,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "0,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "0,25",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,12",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,14",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,16",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,18",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,19",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,25",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,26",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,27",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,28",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,29",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "1,30",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "2,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "2,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "2,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "2,30",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "2,31",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "2,32",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "3,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "3,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "3,32",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "3,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "4,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "4,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "4,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "4,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "5,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "5,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "5,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "6,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "6,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "6,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,18",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,19",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,35",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,36",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,37",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "7,38",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,9",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,28",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,29",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,30",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,31",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,32",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "8,38",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,28",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,38",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "9,39",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "10,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "10,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "10,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "10,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "10,39",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "10,40",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,16",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "11,40",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "12,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "12,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "12,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "12,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "12,40",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "12,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,0",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,1",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "13,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "14,0",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "14,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "14,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "14,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "14,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "14,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,0",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,7",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,30",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,31",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,32",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "15,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,0",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,7",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "16,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,0",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,1",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,2",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,3",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,4",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,7",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "17,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "18,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "18,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "18,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "18,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "18,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "19,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "19,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "19,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "19,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "19,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "20,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "20,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "20,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "20,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "20,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "21,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "21,14",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "21,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "21,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "21,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "21,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,14",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,25",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,26",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,27",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "22,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "23,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "23,6",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "23,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "23,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "23,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "23,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "24,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "24,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "24,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "24,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "24,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "25,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "25,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "25,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "25,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "25,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "26,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "26,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "26,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "26,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "26,41",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "27,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "27,12",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "27,13",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "27,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "27,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "28,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "28,12",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "28,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "28,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "29,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "29,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "29,12",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "29,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "29,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "30,5",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "30,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "30,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "30,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,31",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "31,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "32,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "32,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "32,31",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "32,32",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "32,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "32,34",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "33,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "33,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "33,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "34,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "34,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "34,32",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "34,33",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,16",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,17",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,18",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,19",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,21",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,22",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,23",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,24",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,25",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "35,26",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,8",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,9",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,10",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,11",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,16",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "36,26",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "37,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "37,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "37,26",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "38,15",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "38,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "38,26",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Road",
+      "Label": "",
+      "Position": "39,20",
+      "Size": "1,1",
+      "Icon": null,
+      "Template": "Road",
+      "Color": {
+        "A": 255,
+        "R": 180,
+        "G": 180,
+        "B": 180
+      },
+      "Borderless": true,
+      "Road": true,
+      "Radius": 0,
+      "InfluenceRange": 0
+    },
+    {
+      "Identifier": "Town hall",
+      "Label": "Town Hall",
+      "Position": "20,19",
+      "Size": "4,4",
+      "Icon": null,
+      "Template": "town_hall",
+      "Color": {
+        "A": 255,
+        "R": 245,
+        "G": 166,
+        "B": 35
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 20.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Post office",
+      "Label": "Post Office",
+      "Position": "24,18",
+      "Size": "4,6",
+      "Icon": null,
+      "Template": "post_office",
+      "Color": {
+        "A": 255,
+        "R": 46,
+        "G": 204,
+        "B": 113
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 24.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R1",
+      "Position": "1,22",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R2",
+      "Position": "2,14",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R3",
+      "Position": "2,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R4",
+      "Position": "3,11",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R5",
+      "Position": "3,28",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R6",
+      "Position": "4,17",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R7",
+      "Position": "4,22",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R8",
+      "Position": "5,7",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R9",
+      "Position": "5,14",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R10",
+      "Position": "5,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R11",
+      "Position": "6,11",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R12",
+      "Position": "6,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R13",
+      "Position": "7,22",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R14",
+      "Position": "8,5",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R15",
+      "Position": "8,14",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R16",
+      "Position": "8,18",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R17",
+      "Position": "8,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R18",
+      "Position": "9,9",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R19",
+      "Position": "9,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R20",
+      "Position": "9,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R21",
+      "Position": "10,22",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R22",
+      "Position": "10,28",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R23",
+      "Position": "11,2",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R24",
+      "Position": "11,5",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R25",
+      "Position": "11,12",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R26",
+      "Position": "11,18",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R27",
+      "Position": "11,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R28",
+      "Position": "12,9",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R29",
+      "Position": "12,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R30",
+      "Position": "13,23",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R31",
+      "Position": "13,27",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R32",
+      "Position": "13,38",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R33",
+      "Position": "14,1",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R34",
+      "Position": "14,4",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R35",
+      "Position": "14,12",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R36",
+      "Position": "14,16",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R37",
+      "Position": "14,19",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R38",
+      "Position": "14,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R39",
+      "Position": "15,9",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R40",
+      "Position": "16,24",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R41",
+      "Position": "16,28",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R42",
+      "Position": "16,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R43",
+      "Position": "17,12",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R44",
+      "Position": "17,16",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R45",
+      "Position": "17,20",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R46",
+      "Position": "17,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R47",
+      "Position": "17,38",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R48",
+      "Position": "18,0",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R49",
+      "Position": "18,3",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R50",
+      "Position": "18,7",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R51",
+      "Position": "19,24",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R52",
+      "Position": "19,27",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R53",
+      "Position": "19,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R54",
+      "Position": "20,10",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R55",
+      "Position": "20,16",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R56",
+      "Position": "20,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R57",
+      "Position": "20,38",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R58",
+      "Position": "21,2",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R59",
+      "Position": "21,7",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R60",
+      "Position": "22,28",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R61",
+      "Position": "22,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R62",
+      "Position": "23,10",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R63",
+      "Position": "23,14",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R64",
+      "Position": "23,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R65",
+      "Position": "23,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R66",
+      "Position": "23,38",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R67",
+      "Position": "24,2",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R68",
+      "Position": "24,6",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R69",
+      "Position": "25,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R70",
+      "Position": "26,9",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R71",
+      "Position": "26,14",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R72",
+      "Position": "26,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R73",
+      "Position": "26,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R74",
+      "Position": "26,38",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R75",
+      "Position": "27,2",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R76",
+      "Position": "27,6",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R77",
+      "Position": "28,21",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R78",
+      "Position": "28,31",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R79",
+      "Position": "29,13",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R80",
+      "Position": "29,18",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R81",
+      "Position": "29,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R82",
+      "Position": "29,28",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R83",
+      "Position": "29,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R84",
+      "Position": "30,2",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R85",
+      "Position": "30,8",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R86",
+      "Position": "31,5",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R87",
+      "Position": "32,12",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R88",
+      "Position": "32,15",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R89",
+      "Position": "32,18",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R90",
+      "Position": "32,21",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R91",
+      "Position": "32,25",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R92",
+      "Position": "32,28",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R93",
+      "Position": "32,35",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R94",
+      "Position": "33,8",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R95",
+      "Position": "34,5",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R96",
+      "Position": "35,12",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R97",
+      "Position": "35,27",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R98",
+      "Position": "35,30",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R99",
+      "Position": "35,33",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R100",
+      "Position": "36,17",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R101",
+      "Position": "36,23",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R102",
+      "Position": "37,9",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R103",
+      "Position": "38,12",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R104",
+      "Position": "38,27",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R105",
+      "Position": "39,15",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R106",
+      "Position": "39,21",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R107",
+      "Position": "39,24",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    },
+    {
+      "Identifier": "Residence_tier05",
+      "Label": "R108",
+      "Position": "40,18",
+      "Size": "3,3",
+      "Icon": null,
+      "Template": "residence",
+      "Color": {
+        "A": 255,
+        "R": 74,
+        "G": 144,
+        "B": 217
+      },
+      "Borderless": false,
+      "Road": false,
+      "Radius": 0.0,
+      "InfluenceRange": 0.0
+    }
+  ]
+}

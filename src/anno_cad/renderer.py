@@ -20,7 +20,9 @@ DEFAULT_ICONS_DIR = Path(__file__).resolve().parents[2] / "data" / "icons"
 KIND_COLORS: dict[str, tuple[str, str]] = {
     "residence": ("#5B7FA6", "#1A1A1A"),
     "town_hall": ("#FF5C93", "#1A1A1A"),
+    "arctic_lodge": ("#FF7F50", "#1A1A1A"),
     "post_office": ("#7ED38E", "#1A1A1A"),
+    "arctic_post_office": ("#7ED38E", "#1A1A1A"),
     "post_box": ("#52BE80", "#1A1A1A"),
     "trade_union": ("#B57EDC", "#1A1A1A"),
     "power_plant": ("#FFF200", "#1A1A1A"),
@@ -32,7 +34,9 @@ KIND_COLORS: dict[str, tuple[str, str]] = {
 KIND_DEFAULT_ICONS: dict[str, str] = {
     "residence": "A7_resident.png",
     "town_hall": "A7_townhall.png",
+    "arctic_lodge": "A7_townhall.png",
     "post_office": "A7_post_office_dlc11.png",
+    "arctic_post_office": "A7_post_office.png",
     "post_box": "A7_postbox_b.png",
     "trade_union": "A7_guildhouse.png",
     "power_plant": "A7_electric_works_oil.png",
@@ -40,7 +44,9 @@ KIND_DEFAULT_ICONS: dict[str, str] = {
 
 RADIUS_COLORS: dict[str, str] = {
     "town_hall": "#D81B60",
+    "arctic_lodge": "#D84315",
     "post_office": "#1E8449",
+    "arctic_post_office": "#1E8449",
     "post_box": "#1E8449",
     "trade_union": "#7D3C98",
 }
@@ -277,7 +283,9 @@ def render_layout_png(
     label_map = {
         "residence": "Residence",
         "town_hall": "Town Hall (R=20)",
+        "arctic_lodge": "Arctic Lodge (R=15)",
         "post_office": "Post Office (R=24)",
+        "arctic_post_office": "Arctic Post (R=24)",
         "post_box": "Post Box (R=12)",
         "trade_union": "Trade Union (R=15)",
         "power_plant": "Power Plant",
@@ -286,35 +294,43 @@ def render_layout_png(
         (f"{v} x {label_map.get(k, k)}", "#1C2833", "bold" if k == "residence" else "normal")
         for k, v in counts.items()
     ]
-    b_lines.append((f"{m.get('road_tiles', 0)} x Paved Road", "#566573", "normal"))
+    road_label = "Paved Road" if layout.power_entries else "Road"
+    b_lines.append((f"{m.get('road_tiles', 0)} x {road_label}", "#566573", "normal"))
     y = draw_card(y, 0.055 + 0.028 * len(b_lines), "Buildings", b_lines)
 
-    # Power card with compact gradient bar
-    power_card_h = 0.145
-    y_next = draw_card(
-        y,
-        power_card_h,
-        "Power Grid (<= 71)",
-        [
-            (f"Max Reach: {max_pd} / 71", "#1C2833", "bold"),
-            (f"Margin: +{71 - max_pd} tiles", "#1E8449", "bold"),
-        ],
-    )
-    # Draw smooth mini colorbar inside the Power card
-    bar_x0, bar_w, bar_y, bar_h = 0.08, 0.84, y - power_card_h + 0.025, 0.018
-    n_steps = 40
-    for i in range(n_steps):
-        seg = patches.Rectangle(
-            (bar_x0 + bar_w * i / n_steps, bar_y),
-            bar_w / n_steps + 0.002,
-            bar_h,
-            facecolor=POWER_CMAP(i / (n_steps - 1)),
-            edgecolor="none",
-            transform=ax_info.transAxes,
+    # Power card with compact gradient bar (only when layout has power)
+    if layout.power_entries:
+        power_card_h = 0.145
+        draw_card(
+            y,
+            power_card_h,
+            "Power Grid (<= 71)",
+            [
+                (f"Max Reach: {max_pd} / 71", "#1C2833", "bold"),
+                (f"Margin: +{71 - max_pd} tiles", "#1E8449", "bold"),
+            ],
         )
-        ax_info.add_patch(seg)
-    ax_info.text(bar_x0, bar_y - 0.005, "0", color="#566573", fontsize=7.5, va="top", ha="left", transform=ax_info.transAxes)
-    ax_info.text(bar_x0 + bar_w, bar_y - 0.005, "71", color="#566573", fontsize=7.5, va="top", ha="right", transform=ax_info.transAxes)
+        bar_x0, bar_w, bar_y, bar_h = 0.08, 0.84, y - power_card_h + 0.025, 0.018
+        n_steps = 40
+        for i in range(n_steps):
+            seg = patches.Rectangle(
+                (bar_x0 + bar_w * i / n_steps, bar_y),
+                bar_w / n_steps + 0.002,
+                bar_h,
+                facecolor=POWER_CMAP(i / (n_steps - 1)),
+                edgecolor="none",
+                transform=ax_info.transAxes,
+            )
+            ax_info.add_patch(seg)
+        ax_info.text(bar_x0, bar_y - 0.005, "0", color="#566573", fontsize=7.5, va="top", ha="left", transform=ax_info.transAxes)
+        ax_info.text(bar_x0 + bar_w, bar_y - 0.005, "71", color="#566573", fontsize=7.5, va="top", ha="right", transform=ax_info.transAxes)
+    else:
+        draw_card(
+            y,
+            0.08,
+            "Power Grid",
+            [("N/A (No Electricity)", "#566573", "normal")],
+        )
 
     plt.savefig(out_path, dpi=180, bbox_inches="tight", facecolor="#FFFFFF")
     plt.close(fig)

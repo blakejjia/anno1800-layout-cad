@@ -15,6 +15,20 @@ from PIL import Image
 from .models import Layout, ValidationReport
 
 DEFAULT_ICONS_DIR = Path(__file__).resolve().parents[2] / "data" / "icons"
+DEFAULT_BUILDINGS_JSON = Path(__file__).resolve().parents[2] / "data" / "processed" / "buildings.json"
+_GUID_ICON_MAP: dict[int, str] | None = None
+
+
+def _get_guid_icon_map() -> dict[int, str]:
+    global _GUID_ICON_MAP
+    if _GUID_ICON_MAP is None:
+        _GUID_ICON_MAP = {}
+        if DEFAULT_BUILDINGS_JSON.exists():
+            import json
+            for b in json.loads(DEFAULT_BUILDINGS_JSON.read_text(encoding="utf-8")):
+                if b.get("guid") is not None and b.get("icon_file"):
+                    _GUID_ICON_MAP[int(b["guid"])] = b["icon_file"]
+    return _GUID_ICON_MAP
 
 # Classic Anno Designer flat palette (fill, border)
 KIND_COLORS: dict[str, tuple[str, str]] = {
@@ -63,8 +77,12 @@ POWER_CMAP = LinearSegmentedColormap.from_list(
 )
 
 
-def _load_icon(kind: str, icons_dir: Path) -> Image.Image | None:
-    fname = KIND_DEFAULT_ICONS.get(kind)
+def _load_icon(kind: str, icons_dir: Path, guid: int | None = None) -> Image.Image | None:
+    fname = None
+    if guid is not None:
+        fname = _get_guid_icon_map().get(int(guid))
+    if not fname:
+        fname = KIND_DEFAULT_ICONS.get(kind)
     if not fname:
         return None
     p = icons_dir / fname
@@ -89,6 +107,11 @@ def render_layout_png(
     pad = 2
     x0, x1 = min_x - pad, max_x + 1 + pad
     y0, y1 = min_y - pad, max_y + 1 + pad
+    if layout.metadata.get("repeat_x"):
+        for b in layout.buildings:
+            cy = b.center[1]
+            y0 = min(y0, int(cy - b.influence_radius) - pad)
+            y1 = max(y1, int(cy + b.influence_radius) + pad)
     grid_w = x1 - x0
     grid_h = y1 - y0
 
@@ -171,9 +194,10 @@ def render_layout_png(
         )
         ax.add_patch(rect)
 
-        if b.kind not in icon_cache:
-            icon_cache[b.kind] = _load_icon(b.kind, icons_path)
-        img = icon_cache[b.kind]
+        cache_key = f"{b.kind}:{b.guid}"
+        if cache_key not in icon_cache:
+            icon_cache[cache_key] = _load_icon(b.kind, icons_path, guid=b.guid)
+        img = icon_cache[cache_key]
         cx, cy = b.center
         if img is not None:
             min_dim = min(b.width, b.height)
@@ -356,6 +380,19 @@ def render_layout_png(
             0.075,
             "Power Grid",
             [("N/A (No Electricity)", "#566573", "normal")],
+        )
+
+    # Compact Tree / Orchard coverage card (when present in metadata)
+    tc = layout.metadata.get("tree_coverage")
+    if tc:
+        y = draw_card(
+            y,
+            0.105,
+            "Tree / Orchard Area",
+            [
+                (f"Min Free: {tc['min_pct']:.1f}% ({tc['min_free']}/{tc['req_100']})", "#1E8449", "bold"),
+                (f"Repeat Pitch: {layout.metadata.get('repeat_x', '-')} tiles", "#566573", "normal"),
+            ],
         )
 
     # Compact Production I/O card (for factory layouts)

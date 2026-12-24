@@ -117,9 +117,13 @@ def validate_layout(
     db: AnnoDatabase | None = None,
     *,
     required_radius_kinds: list[str] | None = None,
+    required_radius_targets: dict[str, list[str]] | None = None,
     require_power_for_kinds: list[str] | None = None,
+    require_warehouse_for_kinds: list[str] | None = None,
+    check_non_overlapping_radius_kinds: list[str] | None = None,
     coverage_mode: str = "center",
     max_power_road_distance: int = 71,
+    max_warehouse_road_distance: int = 28,
 ) -> ValidationReport:
     """Run all hard-constraint checks on a layout and return a detailed report."""
     issues: list[ValidationIssue] = []
@@ -226,56 +230,113 @@ def validate_layout(
                         )
                     )
 
-    # 5. Circular radius coverage checks (e.g. town_hall, post_office / post_box)
+    # 5. Circular radius coverage checks (e.g. town_hall, post_office, trade_union)
     by_kind: dict[str, list[PlacedBuilding]] = defaultdict(list)
     for b in layout.buildings:
         by_kind[b.kind].append(b)
 
     coverage_stats: dict[str, Any] = {}
+    radius_checks: dict[str, list[str]] = {}
     if required_radius_kinds:
-        residences = by_kind.get("residence", [])
-        for rkind in required_radius_kinds:
-            sources = by_kind.get(rkind, [])
-            if not sources:
+        for rk in required_radius_kinds:
+            radius_checks[rk] = ["residence"]
+    if required_radius_targets:
+        for rk, tks in required_radius_targets.items():
+            radius_checks[rk] = tks
+
+    for rkind, target_kinds in radius_checks.items():
+        sources = by_kind.get(rkind, [])
+        targets = [b for tk in target_kinds for b in by_kind.get(tk, [])]
+        if not sources:
+            issues.append(
+                ValidationIssue(
+                    severity="error",
+                    code="MISSING_RANGE_BUILDING",
+                    message=f"Required range building kind '{rkind}' is missing",
+                )
+            )
+            continue
+        covered_count = 0
+        max_dist = 0.0
+        for tgt in targets:
+            best_ok = False
+            best_d = float("inf")
+            for src in sources:
+                ok, d = is_in_circular_radius(src, tgt, mode=coverage_mode)
+                if d < best_d:
+                    best_d = d
+                if ok:
+                    best_ok = True
+            if best_ok:
+                covered_count += 1
+                max_dist = max(max_dist, best_d)
+            else:
                 issues.append(
                     ValidationIssue(
                         severity="error",
-                        code="MISSING_RANGE_BUILDING",
-                        message=f"Required range building kind '{rkind}' is missing",
+                        code="OUT_OF_RADIUS",
+                        message=(
+                            f"Building {tgt.id} ({tgt.kind}) at ({tgt.x},{tgt.y}) outside "
+                            f"{rkind} radius (dist={best_d:.2f})"
+                        ),
+                        details={"building": tgt.id, "source_kind": rkind, "dist": best_d},
                     )
                 )
-                continue
-            covered_count = 0
-            max_dist = 0.0
-            for res in residences:
-                best_ok = False
-                best_d = float("inf")
-                for src in sources:
-                    ok, d = is_in_circular_radius(src, res, mode=coverage_mode)
-                    if d < best_d:
-                        best_d = d
-                    if ok:
-                        best_ok = True
-                if best_ok:
-                    covered_count += 1
-                    max_dist = max(max_dist, best_d)
-                else:
+        coverage_stats[rkind] = {
+            "covered": covered_count,
+            "total": len(targets),
+            "max_center_distance": round(max_dist, 3),
+        }
+
+    # 5b. Non-overlapping radius check (e.g. Trade Union / Town Hall circles cannot overlap)
+    if check_non_overlapping_radius_kinds:
+        for rkind in check_non_overlapping_radius_kinds:
+            srcs = by_kind.get(rkind, [])
+            for i in range(len(srcs)):
+                for j in range(i + 1, len(srcs)):
+                    d = _euclidean(srcs[i].center, srcs[j].center)
+                    min_req = srcs[i].influence_radius + srcs[j].influence_radius
+                    if d < min_req - 1e-6:
+                        issues.append(
+                            ValidationIssue(
+                                severity="error",
+                                code="RADIUS_OVERLAP",
+                                message=(
+                                    f"{srcs[i].id} and {srcs[j].id} radii overlap "
+                                    f"(dist={d:.2f} < {min_req:.2f})"
+                                ),
+                                details={"a": srcs[i].id, "b": srcs[j].id, "dist": d, "min_req": min_req},
+                            )
+                        )
+
+    # 5c. Warehouse road-distance check
+    max_wh_dist = None
+    if require_warehouse_for_kinds:
+        wh_sources: list[tuple[int, int, int]] = []
+        for wh in by_kind.get("warehouse", []):
+            for rt in wh.adjacent_tiles() & layout.roads:
+                wh_sources.append((rt[0], rt[1], 1))
+        wh_road_dist = compute_road_bfs(layout.roads, wh_sources) if wh_sources else {}
+        max_wh_dist = 0
+        for tk in require_warehouse_for_kinds:
+            for b in by_kind.get(tk, []):
+                adj = b.adjacent_tiles() & layout.roads
+                dists = [wh_road_dist[r] for r in adj if r in wh_road_dist]
+                if not dists or min(dists) > max_warehouse_road_distance:
+                    d_val = min(dists) if dists else None
                     issues.append(
                         ValidationIssue(
                             severity="error",
-                            code="OUT_OF_RADIUS",
+                            code="WAREHOUSE_OUT_OF_RANGE",
                             message=(
-                                f"Residence {res.id} at ({res.x},{res.y}) outside "
-                                f"{rkind} radius (dist={best_d:.2f})"
+                                f"Factory {b.id} warehouse road dist is {d_val} "
+                                f"(max allowed: {max_warehouse_road_distance})"
                             ),
-                            details={"residence": res.id, "source_kind": rkind, "dist": best_d},
+                            details={"building": b.id, "distance": d_val},
                         )
                     )
-            coverage_stats[rkind] = {
-                "covered": covered_count,
-                "total": len(residences),
-                "max_center_distance": round(max_dist, 3),
-            }
+                else:
+                    max_wh_dist = max(max_wh_dist, min(dists))
 
     # 6. Bounding box & efficiency metrics
     min_x, min_y, max_x, max_y = layout.bounding_box()
@@ -299,6 +360,7 @@ def validate_layout(
         "residence_tile_ratio_over_used": round(residence_tiles / used_tiles, 4) if used_tiles else 0.0,
         "max_building_power_road_distance": max_b_power if power_sources else None,
         "max_road_power_distance": max(road_power_dist.values()) if road_power_dist else None,
+        "max_factory_warehouse_road_distance": max_wh_dist,
         "coverage": coverage_stats,
     }
 

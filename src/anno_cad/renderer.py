@@ -24,8 +24,10 @@ KIND_COLORS: dict[str, tuple[str, str]] = {
     "post_office": ("#7ED38E", "#1A1A1A"),
     "arctic_post_office": ("#7ED38E", "#1A1A1A"),
     "post_box": ("#52BE80", "#1A1A1A"),
-    "trade_union": ("#B57EDC", "#1A1A1A"),
+    "trade_union": ("#BA68C8", "#1A1A1A"),
     "power_plant": ("#FFF200", "#1A1A1A"),
+    "clockmaker": ("#5C9CE6", "#1A1A1A"),
+    "glassmaker": ("#80CBC4", "#1A1A1A"),
     "factory": ("#F5B041", "#1A1A1A"),
     "warehouse": ("#FFDAB9", "#1A1A1A"),
     "public": ("#FFD8B1", "#1A1A1A"),
@@ -40,6 +42,9 @@ KIND_DEFAULT_ICONS: dict[str, str] = {
     "post_box": "A7_postbox_b.png",
     "trade_union": "A7_guildhouse.png",
     "power_plant": "A7_electric_works_oil.png",
+    "clockmaker": "A7_pocket_watch.png",
+    "glassmaker": "A7_glass.png",
+    "warehouse": "A7_warehouse.png",
 }
 
 RADIUS_COLORS: dict[str, str] = {
@@ -130,6 +135,21 @@ def render_layout_png(
             facecolor=rcolor,
             edgecolor="none",
             zorder=2,
+        )
+        ax.add_patch(rect)
+
+    # 2b. Draw railway tiles (dark steel track with cross-ties)
+    for rx, ry in layout.railways:
+        rect = patches.Rectangle(
+            (rx, ry),
+            1.0,
+            1.0,
+            facecolor="#546E7A",
+            edgecolor="#263238",
+            linewidth=0.4,
+            hatch="xxx",
+            alpha=0.9,
+            zorder=3,
         )
         ax.add_patch(rect)
 
@@ -251,13 +271,13 @@ def render_layout_png(
                 yy,
                 txt,
                 color=col,
-                fontsize=9.0,
+                fontsize=8.2,
                 fontweight=wt,
                 va="top",
                 ha="left",
                 transform=ax_info.transAxes,
             )
-            yy -= 0.028
+            yy -= 0.026
         return y_top - height - 0.02
 
     y = 0.99
@@ -288,29 +308,34 @@ def render_layout_png(
         "arctic_post_office": "Arctic Post (R=24)",
         "post_box": "Post Box (R=12)",
         "trade_union": "Trade Union (R=15)",
-        "power_plant": "Power Plant",
+        "power_plant": "Oil Power Plant",
+        "clockmaker": "Clockmakers (7x5)",
+        "glassmaker": "Glassmakers (6x4)",
+        "warehouse": "Warehouse (5x5)",
     }
+    has_power = bool(layout.power_entries or any(b.kind == "power_plant" for b in layout.buildings))
     b_lines = [
-        (f"{v} x {label_map.get(k, k)}", "#1C2833", "bold" if k == "residence" else "normal")
+        (f"{v} x {label_map.get(k, k)}", "#1C2833", "bold" if k in ("residence", "clockmaker", "glassmaker") else "normal")
         for k, v in counts.items()
     ]
-    road_label = "Paved Road" if layout.power_entries else "Road"
+    road_label = "Paved Road" if has_power else "Road"
     b_lines.append((f"{m.get('road_tiles', 0)} x {road_label}", "#566573", "normal"))
-    y = draw_card(y, 0.055 + 0.028 * len(b_lines), "Buildings", b_lines)
+    if layout.railways:
+        b_lines.append((f"{len(layout.railways)} x Railway", "#546E7A", "normal"))
+    y = draw_card(y, 0.052 + 0.026 * len(b_lines), "Buildings", b_lines)
 
     # Power card with compact gradient bar (only when layout has power)
-    if layout.power_entries:
-        power_card_h = 0.145
-        draw_card(
-            y,
-            power_card_h,
-            "Power Grid (<= 71)",
-            [
-                (f"Max Reach: {max_pd} / 71", "#1C2833", "bold"),
-                (f"Margin: +{71 - max_pd} tiles", "#1E8449", "bold"),
-            ],
-        )
-        bar_x0, bar_w, bar_y, bar_h = 0.08, 0.84, y - power_card_h + 0.025, 0.018
+    if has_power:
+        power_card_h = 0.14
+        p_lines = [
+            (f"Max Reach: {max_pd} / 71", "#1C2833", "bold"),
+        ]
+        if m.get("max_factory_warehouse_road_distance") is not None:
+            p_lines.append((f"Max WH Dist: {m['max_factory_warehouse_road_distance']} tiles", "#1E8449", "bold"))
+        else:
+            p_lines.append((f"Margin: +{71 - max_pd} tiles", "#1E8449", "bold"))
+        y_after_p = draw_card(y, power_card_h, "Power & Logistics", p_lines)
+        bar_x0, bar_w, bar_y, bar_h = 0.08, 0.84, y - power_card_h + 0.022, 0.016
         n_steps = 40
         for i in range(n_steps):
             seg = patches.Rectangle(
@@ -324,13 +349,29 @@ def render_layout_png(
             ax_info.add_patch(seg)
         ax_info.text(bar_x0, bar_y - 0.005, "0", color="#566573", fontsize=7.5, va="top", ha="left", transform=ax_info.transAxes)
         ax_info.text(bar_x0 + bar_w, bar_y - 0.005, "71", color="#566573", fontsize=7.5, va="top", ha="right", transform=ax_info.transAxes)
+        y = y_after_p
     else:
-        draw_card(
+        y = draw_card(
             y,
-            0.08,
+            0.075,
             "Power Grid",
             [("N/A (No Electricity)", "#566573", "normal")],
         )
+
+    # Compact Production I/O card (for factory layouts)
+    ps = report.production_summary
+    if ps and ps.get("net_per_min"):
+        io_lines = []
+        for g, val in ps["net_per_min"].items():
+            # Use ASCII English name in parentheses for clean matplotlib rendering
+            short_g = g.split("(")[1].rstrip(")") if "(" in g else g
+            if abs(val) < 1e-3:
+                io_lines.append((f"= {short_g}: balanced", "#566573", "normal"))
+            elif val < 0:
+                io_lines.append((f"IN  {short_g}: {abs(val):.1f}/m", "#C0392B", "bold"))
+            else:
+                io_lines.append((f"OUT {short_g}: +{val:.1f}/m", "#1E8449", "bold"))
+        draw_card(y, 0.052 + 0.026 * len(io_lines), "Production I/O (200%)", io_lines)
 
     plt.savefig(out_path, dpi=180, bbox_inches="tight", facecolor="#FFFFFF")
     plt.close(fig)

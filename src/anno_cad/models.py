@@ -59,11 +59,12 @@ class PowerEntry:
 
 @dataclass
 class Layout:
-    """Complete 2D CAD layout containing buildings, roads, and power entry."""
+    """Complete 2D CAD layout containing buildings, roads, railways, and power entry."""
 
     name: str
     buildings: list[PlacedBuilding] = field(default_factory=list)
     roads: set[tuple[int, int]] = field(default_factory=set)
+    railways: set[tuple[int, int]] = field(default_factory=set)
     power_entries: list[PowerEntry] = field(default_factory=list)
     metadata: dict[str, Any] = field(default_factory=dict)
 
@@ -73,7 +74,7 @@ class Layout:
         for b in self.buildings:
             xs.extend([b.x, b.x + b.width - 1])
             ys.extend([b.y, b.y + b.height - 1])
-        for rx, ry in self.roads:
+        for rx, ry in self.roads | self.railways:
             xs.append(rx)
             ys.append(ry)
         if not xs:
